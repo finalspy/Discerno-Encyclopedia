@@ -7,6 +7,7 @@ status: in-review
 translated_from:
   lang: fr
   hash: "28c42415d28e9cd2"
+  by: claude
 ---
 ## Cómo funciona
 

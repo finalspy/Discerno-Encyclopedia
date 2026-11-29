@@ -8,6 +8,7 @@ status: in-review
 translated_from:
   lang: fr
   hash: "0bb4ced2c454f795"
+  by: claude
 ---
 ## Definição
 

@@ -40,7 +40,7 @@ A YAML front matter block followed by Markdown. Required fields: `slug`, `type`,
 
 The entries are written in French. Each translation is its own file, `entries/<lang>/<slug>.md`, in one of the languages of `scripts/languages.ts` (English, Spanish, German, Italian, Portuguese, Dutch, Polish, Romanian, Russian, Ukrainian, Turkish, Arabic, Hindi, Indonesian, Japanese, Korean, simplified Chinese). Translations are written and reviewed like the entries, through commits and merge requests; no translation service is called by the build.
 
-A translation carries only what is written in a language: `slug`, `lang`, `title`, `synonyms`, `summary`, its own `status`, and `translated_from` (`lang` of the source, and `hash`, the fingerprint of the source text it translates). Type, themes, related entries, classifications and references come from the source entry. The body has the sections of the type with the titles of its language, and a `laws-and-adages` entry keeps its status paragraph.
+A translation carries only what is written in a language: `slug`, `lang`, `title`, `synonyms`, `summary`, its own `status`, and `translated_from` (`lang` of the source, `hash`, the fingerprint of the source text it translates, and `by`, who wrote the translation: `claude`, the name of a local model such as `translategemma:27b`, or `human`). Type, themes, related entries, classifications and references come from the source entry. The body has the sections of the type with the titles of its language, and a `laws-and-adages` entry keeps its status paragraph.
 
 ```yaml
 ---
@@ -52,6 +52,7 @@ status: in-review
 translated_from:
   lang: fr
   hash: "4656512ae20a0bac"
+  by: human
 ---
 ```
 

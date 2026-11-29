@@ -24,6 +24,11 @@ export interface TranslationFrontMatter {
      * Written in quotes: YAML would read some hexadecimal strings as numbers.
      */
     hash: string;
+    /**
+     * Who wrote the translation: `claude`, the name of a local model (`translategemma:27b`) or `human`. A reviewed
+     * translation keeps its first writer; its review shows in `status`.
+     */
+    by: string;
   };
 }
 
@@ -46,10 +51,11 @@ const schema = {
     translated_from: {
       type: 'object',
       additionalProperties: false,
-      required: ['lang', 'hash'],
+      required: ['lang', 'hash', 'by'],
       properties: {
         lang: { type: 'string', enum: LANGUAGES },
-        hash: { type: 'string', pattern: '^[0-9a-f]{16}$' }
+        hash: { type: 'string', pattern: '^[0-9a-f]{16}$' },
+        by: { type: 'string', pattern: '^[a-z0-9][a-z0-9._:/-]*$' }
       }
     }
   }

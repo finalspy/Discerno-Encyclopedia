@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { basename } from 'node:path';
+import { parseTranslation } from './translation.ts';
 import { listOpenIssues, validateDirectory, validateTranslations } from './validate.ts';
 
 function fixture(name: string): string {
@@ -90,4 +91,14 @@ test('checks translations against their source entry', () => {
     ['framing']
   );
   assert.equal(report.counts.get('fr'), 3);
+});
+
+test('requires the writer of a translation', () => {
+  const translation = (by: string): string =>
+    `---\nslug: a\nlang: en\ntitle: A\nsummary: S.\nstatus: in-review\ntranslated_from:\n  lang: fr\n  hash: "0123456789abcdef"\n${by}---\n`;
+  assert.equal(parseTranslation(translation('  by: translategemma:27b\n')).ok, true);
+  const missing = parseTranslation(translation(''));
+  assert.equal(missing.ok, false);
+  assert.ok(!missing.ok && missing.errors.some((error) => error.includes("'by'")), JSON.stringify(missing));
+  assert.equal(parseTranslation(translation('  by: Some Tool\n')).ok, false);
 });
