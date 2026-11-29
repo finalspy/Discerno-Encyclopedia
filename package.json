@@ -15,6 +15,7 @@
   },
   "exports": {
     "./entry": "./scripts/entry.ts",
+    "./languages": "./scripts/languages.ts",
     "./translation": "./scripts/translation.ts",
     "./validate": "./scripts/validate.ts",
     "./schema/entry.schema.json": "./schema/entry.schema.json",
