@@ -12,9 +12,9 @@ The rules every entry follows are in [CHARTER.md](CHARTER.md). To contribute, se
 entries/                  one Markdown file per entry: entries/<slug>.md (French, the source language)
 entries/<lang>/           translations: entries/<lang>/<slug>.md
 schema/entry.schema.json  JSON Schema (draft 2020-12) of the front matter
-scripts/                  validator and static site builder (TypeScript, run natively by Node 24), with their tests
+scripts/                  validator and static site builder (TypeScript, run natively by Node 24), with their tests; release scripts (POSIX sh)
 site/                     style sheet and script of the static site
-.github/workflows/        site build and deployment to GitHub Pages
+.github/workflows/        site build, deployment to GitHub Pages and release
 tests/fixtures/           valid and invalid sample entries used by the tests
 LICENSE                   copyright notice, licenses by kind of file, attribution
 LICENSES/                 license texts
@@ -101,6 +101,14 @@ Reusing an entry requires credit, a link to the license and a note of any change
 > "Entry title", Antimanip Encyclopedia, YPETIT, CC BY-SA 4.0, https://github.com/finalspy/Discerno-Encyclopedia
 
 What you build from an entry is shared under the same license.
+
+## Releases
+
+After the deployment of the site, the `release` job of `.github/workflows/pages.yml` computes the next version from the Conventional Commits since the last tag (`scripts/calculate-version.sh --strict`), then creates the tag and the GitHub release, with notes grouped by type (`scripts/release-notes.sh`). No tag is made by hand.
+
+- Versions are strict semver without a `v` prefix: `type!:` or `BREAKING CHANGE` gives a major release, `feat` a minor one, any other type a patch.
+- A commit that does not follow Conventional Commits fails the job. Accepted types: `build`, `chore`, `ci`, `docs`, `feat`, `fix`, `hotfix`, `perf`, `refactor`, `style`, `test`.
+- `package.json` keeps its version: the released version is the tag.
 
 ## Sources of the topic list
 

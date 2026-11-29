@@ -62,3 +62,33 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Version computed from the Conventional Commits since the last tag, then tag (bare semver) and GitHub release,
+  # only once the site is deployed. No tag is made by hand.
+  release:
+    needs: deploy
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Full history and tags: version calculation and release notes.
+          fetch-depth: 0
+      - name: Compute the next version
+        # Assignment first: a failure of the script must fail the step.
+        run: |
+          version_line="$(sh scripts/calculate-version.sh --strict)"
+          echo "$version_line" >> "$GITHUB_ENV"
+      - name: Create the tag and the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$NEW_TAG" ]; then
+            echo "No releasable change since the last tag."
+            exit 0
+          fi
+          sh scripts/release-notes.sh "$NEW_TAG" > "$RUNNER_TEMP/release_notes.md"
+          cat "$RUNNER_TEMP/release_notes.md"
+          gh release create "$NEW_TAG" --target "$GITHUB_SHA" --title "$NEW_TAG" --notes-file "$RUNNER_TEMP/release_notes.md"
