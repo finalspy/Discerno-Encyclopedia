@@ -554,3 +554,16 @@ h1::after {
 .site-footer p {
   margin: 0;
 }
+
+/* The credit of the footer: the shield of Normandy before its text. */
+.made-in {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.made-in__logo {
+  width: auto;
+  height: 0.875rem;
+  flex-shrink: 0;
+}

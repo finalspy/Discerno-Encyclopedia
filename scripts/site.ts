@@ -85,6 +85,14 @@ export function readDonation(source: Readonly<Record<string, string | undefined>
 const HEART_SVG =
   '<svg class="support-link__heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 20.3l-1.3-1.2C6 14.9 3 12.2 3 8.8 3 6.1 5.1 4 7.8 4c1.5 0 3 .7 4.2 1.9C13.2 4.7 14.7 4 16.2 4 18.9 4 21 6.1 21 8.8c0 3.4-3 6.1-7.7 10.3z"/></svg>';
 
+/**
+ * Footer credit, linked to the site of the Normandy Region, opened in a new tab, after the arms of Normandy (gules, two
+ * leopards or): site/brand/normandy-arms.svg, "Blason region fr Normandie.svg" of Wikimedia Commons, public domain.
+ */
+function madeInLink(assetPrefix: string): string {
+  return `<a class="made-in" href="https://www.normandie.fr/" target="_blank" rel="noopener noreferrer"><img class="made-in__logo" src="${assetPrefix}brand/normandy-arms.svg" alt="" width="12" height="14">Fait en Normandie</a>`;
+}
+
 /** The heart button to the donation page, opened in a new tab; a click counts as the Umami event donate-open, with its place. */
 function supportLink(donationUrl: string | null, place: 'header' | 'footer'): string {
   if (donationUrl === null) {
@@ -178,7 +186,7 @@ ${content}
 </main>
 <footer class="site-footer">
 <div class="site-footer__inner">
-<p>Version ${escapeHtml(context.version)}, ${escapeHtml(context.buildDate)} · ©@finalspy · Contenu sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="${escapeHtml(context.repositoryUrl)}">Source et contributions</a> · <a href="${escapeHtml(discussionsUrl(context.repositoryUrl))}">Discussions</a> · <a href="${assetPrefix}mentions-legales.html">Mentions légales</a></p>
+<p>Version ${escapeHtml(context.version)}, ${escapeHtml(context.buildDate)} · ©@finalspy · Contenu sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="${escapeHtml(context.repositoryUrl)}">Source et contributions</a> · <a href="${escapeHtml(discussionsUrl(context.repositoryUrl))}">Discussions</a> · <a href="${assetPrefix}mentions-legales.html">Mentions légales</a> · ${madeInLink(assetPrefix)}</p>
 ${supportLink(context.donationUrl, 'footer')}
 </div>
 </footer>

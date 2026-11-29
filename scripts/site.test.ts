@@ -105,6 +105,17 @@ describe('legal notice page', () => {
   });
 });
 
+describe('footer credit', () => {
+  it('links every page to the Normandy Region, with its shield, in a new tab', () => {
+    for (const html of renderSite([entry('a')], CONTEXT).values()) {
+      assert.match(
+        html,
+        /<a class="made-in" href="https:\/\/www\.normandie\.fr\/" target="_blank" rel="noopener noreferrer"><img class="made-in__logo" src="(\.\.\/)?brand\/normandy-arms\.svg" alt=""[^>]*>Fait en Normandie<\/a>/
+      );
+    }
+  });
+});
+
 describe('renderSite', () => {
   it('adds the Umami script to every page when it is configured', () => {
     const analytics = { src: 'https://stats.example.org/script.js', websiteId: 'id-1' };
