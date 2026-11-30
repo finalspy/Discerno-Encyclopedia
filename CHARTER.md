@@ -20,6 +20,8 @@ The encyclopedia describes **forms** (techniques, signs, mechanisms), never conc
 
 ## Sourcing
 
+The details of these rules (accepted sources, independence, checking a reference, criteria for fact-checking organizations) are in [SOURCING.md](SOURCING.md).
+
 9. Every factual claim is supported by a listed reference: peer-reviewed work, a scholarly book, a primary document, or a recognized reference institution. Encyclopedias and press articles may be added as pointers, not as the only support.
 10. A contested claim has at least two independent sources. Where scholars disagree, the entry says so and presents the positions without ranking them by political convenience.
 11. References are checked against the actual work (title, authors, year, venue) by a reviewer before publication; a DOI or an Open Library record found for a reference is verified against its title, authors and year, never trusted for its title alone. Wikipedia and classification identifiers (DISARM, SemEval, LOGIC) are pointers, never proof.

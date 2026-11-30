@@ -4,7 +4,7 @@ Entries on cognitive biases, manipulation techniques, fallacies and rhetorical d
 
 This repository is a content repository: applications read the entries and the schema from it, for example as a git submodule.
 
-The rules every entry follows are in [CHARTER.md](CHARTER.md). To contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).
+The rules every entry follows are in [CHARTER.md](CHARTER.md), how sources are chosen and checked in [SOURCING.md](SOURCING.md), and how the analyzer will score a text in [SCORING.md](SCORING.md). To contribute, see [CONTRIBUTING.md](CONTRIBUTING.md); to review an entry or a translation, [REVIEWING.md](REVIEWING.md).
 
 ## Layout
 
