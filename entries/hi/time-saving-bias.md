@@ -3,7 +3,7 @@ slug: time-saving-bias
 lang: hi
 title: "समय-बचत पूर्वाग्रह"
 summary: "हम अक्सर इस बात का अतिरंजित आकलन करते हैं कि उच्च गति से और तेज़ चलने से कितना समय बचा, और कम गति पर समय बचाने के लाभ का अंडर-एस्टीमेट (कम आकलन) करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d9839d82bec790e0"

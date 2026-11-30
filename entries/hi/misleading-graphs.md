@@ -3,7 +3,7 @@ slug: misleading-graphs
 lang: hi
 title: "भ्रामक ग्राफ़"
 summary: "हम सटीक डेटा को एक ग्राफिकल रूप में प्रस्तुत करते हैं जो उसकी व्याख्या को विकृत कर देता है, उदाहरण के लिए एक कटे हुए अक्ष (truncated axis) का उपयोग करके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "129648f187b67e34"

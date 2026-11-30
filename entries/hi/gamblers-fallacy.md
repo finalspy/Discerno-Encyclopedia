@@ -4,7 +4,7 @@ lang: hi
 title: "सट्टेबाज़ का भ्रम"
 synonyms: ["मोंटे कार्लो भ्रम"]
 summary: "हम मानते हैं कि एक स्वतंत्र यादृच्छिक घटना की संभावना बढ़ जाती है क्योंकि वह लंबे समय से नहीं हुई है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ee10f99f92cab73d"

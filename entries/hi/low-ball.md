@@ -4,7 +4,7 @@ lang: hi
 title: "लो-बॉल तकनीक"
 synonyms: ["लो-बॉल"]
 summary: "हम अनुकूल शर्तों पर एक समझौता करते हैं, फिर निर्णय लेने के बाद उन्हें खराब कर देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "774b695e0d457ba5"

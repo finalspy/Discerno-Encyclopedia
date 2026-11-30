@@ -3,7 +3,7 @@ slug: endowment-effect
 lang: hi
 title: "स्वामित्व प्रभाव"
 summary: "किसी वस्तु को केवल इसलिए अधिक मूल्यवान माना जाता है क्योंकि वह हमारी संपत्ति है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2a44654af4239289"

@@ -3,7 +3,7 @@ slug: normalcy-bias
 lang: hi
 title: "सामान्यता पूर्वाग्रह"
 summary: "चेतावनी के सामने, हम अक्सर मानते हैं कि सब कुछ सामान्य रूप से जारी रहेगा और खतरे को कम आंकते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4ed4619f00f684f2"

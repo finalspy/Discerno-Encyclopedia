@@ -3,7 +3,7 @@ slug: outcome-bias
 lang: hi
 title: "परिणाम पूर्वाग्रह"
 summary: "निर्णय की गुणवत्ता उस परिणाम के आधार पर मापी जाती है, जिस समय वह लिया गया था उस समय हमें क्या पता था, उसके आधार पर नहीं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "eac17646b0ca9940"

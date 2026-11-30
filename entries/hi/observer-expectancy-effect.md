@@ -4,7 +4,7 @@ lang: hi
 title: "प्रेक्षक-अपेक्षा प्रभाव"
 synonyms: ["प्रयोगकर्ता पूर्वाग्रह", "रोसेन्थल प्रभाव"]
 summary: "एक शोधकर्ता या मूल्यांकक की अपेक्षाएँ, बिना किसी इरादे के, उनके परिणामों को प्रभावित करती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "16fb7e6249dff7fe"

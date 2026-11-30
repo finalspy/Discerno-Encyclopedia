@@ -3,7 +3,7 @@ slug: anthropomorphism
 lang: hi
 title: "मानवीकरण"
 summary: "हम जानवरों, वस्तुओं या प्रणालियों को मानव इरादे, भावनाएँ या चेतना प्रदान करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "212f9b817fde092c"

@@ -3,7 +3,7 @@ slug: betteridges-law
 lang: hi
 title: "बेटरिज का नियम"
 summary: "एक प्रचलित कहावत के अनुसार, एक प्रश्न चिह्न से समाप्त होने वाले शीर्षक को 'नहीं' का उत्तर दिया जा सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "929d7f6bf7bd125b"

@@ -4,7 +4,7 @@ lang: hi
 title: "लोडेड प्रश्न"
 synonyms: ["पूर्वधारणा आधारित प्रश्न"]
 summary: "ऐसा प्रश्न पूछा जाता है जिसमें एक अप्रमाणित दावा छिपा होता है, जिससे कोई भी सीधा उत्तर उस दावे को मानता हुआ लगता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "69482ae494b05404"

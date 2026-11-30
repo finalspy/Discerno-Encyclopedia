@@ -3,7 +3,7 @@ slug: duration-neglect
 lang: hi
 title: "अवधि उपेक्षा"
 summary: "किसी अनुभव की अवधि, उसके स्मरण में कम महत्व रखती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e93bdcc80782a820"

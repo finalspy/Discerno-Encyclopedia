@@ -3,7 +3,7 @@ slug: reverse-psychology
 lang: hi
 title: "उल्टा मनोविज्ञान"
 summary: "किसी को किसी कार्य के लिए प्रेरित करने के लिए, हम उसका उल्टा सुझाव देते हैं, इस उम्मीद पर कि वह उससे विरोध करने की इच्छा रखेगा।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "381f329fc212f5e0"

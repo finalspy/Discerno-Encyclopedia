@@ -3,7 +3,7 @@ slug: guilt-by-association
 lang: hi
 title: "सहयोग से दोष"
 summary: "जब किसी व्यक्ति या विचार को किसी ऐसे व्यक्ति या चीज़ से जोड़ा जाता है जिसे समाज में नकारात्मक रूप से देखा जाता है, तो उस व्यक्ति या विचार की विश्वसनीयता को कमजोर कर दिया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "802c5ea2acddb323"

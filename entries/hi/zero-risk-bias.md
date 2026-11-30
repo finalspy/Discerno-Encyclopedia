@@ -3,7 +3,7 @@ slug: zero-risk-bias
 lang: hi
 title: "शून्य-जोखिम पूर्वाग्रह"
 summary: "हम एक छोटे जोखिम को पूरी तरह समाप्त करने को, एक बड़े जोखिम को और भी कम करने की तुलना में अधिक पसंद करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "88ea36e304608fee"

@@ -4,7 +4,7 @@ lang: hi
 title: "नैतिक क्रेडेंशियल प्रभाव"
 synonyms: ["नैतिक लाइसेंसिंग"]
 summary: "जब हम यह प्रदर्शित कर देते हैं कि हम अच्छे लोग हैं, तो हम बाद में कम नैतिक विकल्पों को चुनने के लिए अधिक स्वतंत्र महसूस करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ba4f940a2f19e888"

@@ -4,7 +4,7 @@ lang: hi
 title: "भ्रामक सत्य प्रभाव"
 synonyms: ["सरल पुनरावृत्ति प्रभाव"]
 summary: "एक बार-बार दोहराई गई बात, चाहे वह सटीक हो या न हो, अधिक सत्य मानी जाती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b8051a48cd08e710"

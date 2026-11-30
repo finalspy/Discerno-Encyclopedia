@@ -3,7 +3,7 @@ slug: self-reference-effect
 lang: hi
 title: "स्व-संदर्भ प्रभाव"
 summary: "जब हम किसी जानकारी को अपने आप से जोड़ते हैं, तो उसे बेहतर याद रखा जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "381f7097b7f4c92a"

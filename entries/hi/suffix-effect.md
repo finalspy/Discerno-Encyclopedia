@@ -3,7 +3,7 @@ slug: suffix-effect
 lang: hi
 title: "प्रत्यय प्रभाव"
 summary: "सूची के अंत में सुना गया एक तत्व, जिसे याद रखने की आवश्यकता नहीं होती, उस सूची के अंतिम तत्वों की पुनरावृत्ति को कम कर देता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "43b8b7127dfa8133"

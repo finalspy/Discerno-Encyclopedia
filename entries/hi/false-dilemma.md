@@ -4,7 +4,7 @@ lang: hi
 title: "मिथ्या द्वैध"
 synonyms: ["अमान्य द्वैत"]
 summary: "दूसरी उपलब्ध विकल्पों के बावजूद, केवल दो विकल्पों को ही एकमात्र संभावित प्रस्तुत करना।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ccc947ffb328c614"

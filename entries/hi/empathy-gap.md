@@ -4,7 +4,7 @@ lang: hi
 title: "सहानुभूति अंतर"
 synonyms: ["गर्म-ठंडा अंतर"]
 summary: "ठंडे दिमाग में, हम भूख, डर या गुस्से के अपने और दूसरों के निर्णयों पर पड़ने वाले प्रभाव को कम आंकते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "14e325a2632b0a57"

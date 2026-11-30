@@ -3,7 +3,7 @@ slug: peak-end-rule
 lang: hi
 title: "पीक-एंड नियम"
 summary: "किसी अनुभव का मूल्यांकन मुख्य रूप से उसके सबसे तीव्र क्षण और उसके अंत के आधार पर किया जाता है, न कि उसके समग्र स्वरूप के आधार पर।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "721b1b79d1f99d83"

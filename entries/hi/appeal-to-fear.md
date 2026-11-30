@@ -4,7 +4,7 @@ lang: hi
 title: "भय की अपील"
 synonyms: ["भय से तर्क", "डराने की रणनीतियाँ"]
 summary: "हम किसी विचार को स्वीकार कराने के लिए, जोखिम को सिद्ध करने की तुलना में, इसके न स्वीकारे जाने पर होने वाले परिणामों के डर को जगाते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f20adc0270aaada3"

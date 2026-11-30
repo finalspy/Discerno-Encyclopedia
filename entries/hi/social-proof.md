@@ -3,7 +3,7 @@ slug: social-proof
 lang: hi
 title: "सामाजिक प्रमाण"
 summary: "हम किसी विकल्प को स्वीकार करवाते हैं, यह दिखाकर कि बहुत से अन्य लोग ने इसे पहले ही स्वीकार कर लिया है, चाहे वास्तव में हो या केवल दिखावे के लिए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "fe537a9ce8701e0f"

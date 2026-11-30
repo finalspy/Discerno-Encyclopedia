@@ -3,7 +3,7 @@ slug: contrast-effect
 lang: hi
 title: "विरोधाभास प्रभाव"
 summary: "कुछ चीज़ें बेहतर या खराब लगती हैं, इस बात पर निर्भर करता है कि हमने उन्हें किस चीज़ से तुलना की है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2396f8d01810839c"

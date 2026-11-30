@@ -3,7 +3,7 @@ slug: illusion-of-transparency
 lang: hi
 title: "पारदर्शिता का भ्रम"
 summary: "हम अक्सर इस बात को अधिक महत्व देते हैं कि दूसरे लोग हमारे भावनाओं या विचारों को कितनी गहराई से समझते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "77b7954520029bd2"

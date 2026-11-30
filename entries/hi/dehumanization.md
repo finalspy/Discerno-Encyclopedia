@@ -3,7 +3,7 @@ slug: dehumanization
 lang: hi
 title: "मनुष्यता का हनन"
 summary: "लोगों को मानवता से नीचे (कीड़े-मकोड़े, परजीवी, जानवर) के रूप में प्रस्तुत करना, ताकि उन्हें समाज से बाहर निकालना या उनके विरुद्ध हिंसा करना स्वीकार्य हो सके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b71f040088553040"

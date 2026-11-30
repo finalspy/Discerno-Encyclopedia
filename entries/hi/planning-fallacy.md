@@ -3,7 +3,7 @@ slug: planning-fallacy
 lang: hi
 title: "योजना त्रुटि"
 summary: "हम अक्सर किसी कार्य को पूरा करने के लिए आवश्यक समय और संसाधनों का अनुमान कम लगाते हैं, भले ही हमें पता हो कि समान प्रकृति के अन्य कार्य देर से पूरे हुए हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "75ef0df1db8bed1b"

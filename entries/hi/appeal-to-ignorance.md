@@ -4,7 +4,7 @@ lang: hi
 title: "अज्ञानता की अपील"
 synonyms: ["अज्ञानता की ओर तर्क"]
 summary: "हम किसी कथन को सत्य मानते हैं क्योंकि उसे खंडित नहीं किया गया है, या गलत मानते हैं क्योंकि उसे सिद्ध नहीं किया गया है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "25c0ff4e01810ed1"

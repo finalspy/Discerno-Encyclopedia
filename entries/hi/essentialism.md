@@ -3,7 +3,7 @@ slug: essentialism
 lang: hi
 title: "सारवाद"
 summary: "हम मानते हैं कि किसी वर्ग के सदस्य एक गहरी और अपरिवर्तनीय प्रकृति साझा करते हैं, जो यह समझाती है कि वे कौन हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "9a015f260eb919a7"

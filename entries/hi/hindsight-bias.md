@@ -4,7 +4,7 @@ lang: hi
 title: "पश्चाद्विचार पूर्वाग्रह"
 synonyms: ["पश्च-दृष्टि पूर्वाग्रह", "मुझे पहले से ही पता था"]
 summary: "परिणाम पता चलने के बाद, हम उसे उससे अधिक पूर्वानुमानित मानते हैं जितना वह वास्तव में था।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b1436ddcc02455f4"

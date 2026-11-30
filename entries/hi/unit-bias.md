@@ -3,7 +3,7 @@ slug: unit-bias
 lang: hi
 title: "इकाई पूर्वाग्रह"
 summary: "एक प्रस्तावित इकाई, जैसे कि एक हिस्सा या एक पैकेट, को उपभोग के लिए सही मात्रा माना जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c1ffc23aee7a0f09"

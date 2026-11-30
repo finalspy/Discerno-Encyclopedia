@@ -3,7 +3,7 @@ slug: name-calling
 lang: hi
 title: "अपमानजनक नाम देना"
 summary: "किसी व्यक्ति, समूह या विचार को एक अपमानजनक लेबल लगाया जाता है, ताकि उसके तर्कों का परीक्षण किए बिना उसे अयोग्य घोषित कर दिया जा सके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "924904ff10854c30"

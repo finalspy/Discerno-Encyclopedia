@@ -3,7 +3,7 @@ slug: egocentric-bias
 lang: hi
 title: "स्व-केंद्रित पूर्वाग्रह"
 summary: "हम अक्सर अपने ही दृष्टिकोण पर अधिक भरोसा करते हैं और सामूहिक कार्यों में अपनी भूमिका को अत्यधिक महत्व देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "46b9b681427c00ed"

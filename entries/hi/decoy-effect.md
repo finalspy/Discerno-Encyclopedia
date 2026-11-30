@@ -4,7 +4,7 @@ lang: hi
 title: "डिकॉय प्रभाव"
 synonyms: ["असममित प्रभुत्व प्रभाव"]
 summary: "किसी कम आकर्षक विकल्प का जोड़ना, जिसे किसी को चुनना नहीं चाहिए, किसी अन्य विकल्प को और भी अधिक आकर्षक बना देता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "bb0bb1e769feb556"

@@ -4,7 +4,7 @@ lang: hi
 title: "ह्यूम की गिलोटीन"
 synonyms: ["ह्यूम का नियम", "है-होना समस्या"]
 summary: "हम केवल 'है' की वर्णन से यह निष्कर्ष नहीं निकाल सकते कि 'होना चाहिए' क्या है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a46b5b50508e0fac"

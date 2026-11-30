@@ -3,7 +3,7 @@ slug: masked-man-fallacy
 lang: hi
 title: "मास्क्ड मैन तर्क"
 summary: "हम यह निष्कर्ष निकालते हैं कि दो चीज़ें अलग-अलग हैं, क्योंकि हमें एक के बारे में कुछ पता है, जबकि हमें यह नहीं पता कि वह दूसरी के लिए भी लागू है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "82580ca7fc56d28c"

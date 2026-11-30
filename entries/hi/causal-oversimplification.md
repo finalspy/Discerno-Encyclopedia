@@ -4,7 +4,7 @@ lang: hi
 title: "कारण-प्रभाव की अति-सरलीकरण"
 synonyms: ["एकमात्र कारण"]
 summary: "हम एक जटिल घटना को केवल एक ही कारण से समझाते हैं, जबकि अन्य कारकों को नज़रअंदाज़ कर देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "3a2626fe7eaa099f"

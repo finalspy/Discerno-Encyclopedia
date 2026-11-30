@@ -4,7 +4,7 @@ lang: hi
 title: "जोखिम क्षतिपूर्ति"
 synonyms: ["पेल्ट्ज़मैन प्रभाव"]
 summary: "जब हमें अधिक सुरक्षा का अहसास होता है, तो हम अधिक जोखिम उठा सकते हैं, जिससे अपेक्षित लाभ का एक हिस्सा कम हो जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "82d44c91bd33140b"

@@ -3,7 +3,7 @@ slug: modality-effect
 lang: hi
 title: "मॉडैलिटी प्रभाव"
 summary: "सुनी गई सूची के अंत को पढ़ी गई सूची के अंत की तुलना में बेहतर याद रखा जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e6dcf677deab0498"

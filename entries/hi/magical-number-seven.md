@@ -3,7 +3,7 @@ slug: magical-number-seven
 lang: hi
 title: "जादुई संख्या सात"
 summary: "हमारा कार्यकारी स्मृति एक साथ केवल कुछ ही तत्वों को धारण करती है, और इनकी सटीक संख्या को लेकर विवाद चल रहा है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6db44a9047cbee5f"

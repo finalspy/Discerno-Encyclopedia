@@ -4,7 +4,7 @@ lang: hi
 title: "सेगन मानक"
 synonyms: ["असाधारण दावों के लिए असाधारण प्रमाण आवश्यक हैं"]
 summary: "जितना अधिक कोई कथन पहले से स्थापित तथ्यों के विरोध में होता है, उतनी ही मजबूत प्रमाणों की आवश्यकता होती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6254aef711a6c53b"

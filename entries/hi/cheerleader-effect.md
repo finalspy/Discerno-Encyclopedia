@@ -3,7 +3,7 @@ slug: cheerleader-effect
 lang: hi
 title: "चीयरलीडर प्रभाव"
 summary: "कोई व्यक्ति अकेले देखे जाने की तुलना में समूह के बीच अधिक आकर्षक लगता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d6ca70d77e29600b"

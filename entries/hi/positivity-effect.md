@@ -3,7 +3,7 @@ slug: positivity-effect
 lang: hi
 title: "सकारात्मकता प्रभाव"
 summary: "आयु के साथ, लोग सकारात्मक सूचनाओं पर अधिक ध्यान देने और उन्हें बेहतर ढंग से याद रखने की प्रवृत्ति रखते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "1c0ae9c533ffb32c"

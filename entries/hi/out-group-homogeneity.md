@@ -3,7 +3,7 @@ slug: out-group-homogeneity
 lang: hi
 title: "बाहरी समूह समरूपता पूर्वाग्रह"
 summary: "हम अन्य समूहों के सदस्यों को अपने समूह के सदस्यों की तुलना में एक-दूसरे के अधिक समान मानते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "62e4123613d61290"

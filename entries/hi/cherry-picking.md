@@ -4,7 +4,7 @@ lang: hi
 title: "चेरी-पिकिंग"
 synonyms: ["चेरी पिकिंग", "चयनित प्रमाण का तर्क", "दबा हुआ प्रमाण"]
 summary: "केवल वे आँकड़े या अध्ययन चुनना जो दावे के पक्ष में हों, और विरोध करने वालों पर चुप रहना।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6fb9383583642709"

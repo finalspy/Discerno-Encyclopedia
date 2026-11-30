@@ -4,7 +4,7 @@ lang: hi
 title: "एन्करिंग"
 synonyms: ["एन्करिंग प्रभाव"]
 summary: "एक प्रारंभिक मान, भले ही वह मनमाना हो, बाद की गणनाओं को स्थायी रूप से प्रभावित करता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4656512ae20a0bac"

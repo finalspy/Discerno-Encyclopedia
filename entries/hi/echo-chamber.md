@@ -3,7 +3,7 @@ slug: echo-chamber
 lang: hi
 title: "इको चैंबर और बुलबुले"
 summary: "एक बुलबुले में, कुछ आवाज़ें गायब हो जाती हैं। एक गूँज की कमरा में, बाहरी आवाज़ों को सक्रिय रूप से अस्वीकार या अपमानित किया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b9bd8ba5d7676f4c"

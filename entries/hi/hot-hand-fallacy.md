@@ -3,7 +3,7 @@ slug: hot-hand-fallacy
 lang: hi
 title: "हॉट-हैंड भ्रम"
 summary: "यह माना जाता है कि एक व्यक्ति जिसने कई बार सफलता हासिल की है, उसके फिर से सफल होने के अवसर अधिक होते हैं, भले ही ये परिणाम स्वतंत्र हों।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "545ceec03e08b148"

@@ -4,7 +4,7 @@ lang: hi
 title: "डूबी लागत भ्रम"
 synonyms: ["संकट लागत", "संकल्पना का बढ़ावा"]
 summary: "हम किसी कार्रवाई को जारी रखते हैं क्योंकि हमने पहले ही उसमें समय या पैसा लगा दिया है, हालाँकि ये लागत अब वापस नहीं की जा सकतीं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f7ee57acb3459149"

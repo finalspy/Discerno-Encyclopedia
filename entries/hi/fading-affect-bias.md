@@ -3,7 +3,7 @@ slug: fading-affect-bias
 lang: hi
 title: "भावना-क्षय पूर्वाग्रह"
 summary: "नकारात्मक स्मृतियों से जुड़ी भावनाएँ सकारात्मक स्मृतियों से जुड़ी भावनाओं की तुलना में तेज़ी से कम हो जाती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2da8a03fa2e39c9a"

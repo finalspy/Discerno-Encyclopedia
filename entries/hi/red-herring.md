@@ -4,7 +4,7 @@ lang: hi
 title: "ध्यान भटकाना"
 synonyms: ["विचलन"]
 summary: "पूछे गए प्रश्न का उत्तर देने से बचने के लिए चर्चा को किसी मिलते-जुलते, प्रासंगिक लगने वाले विषय की ओर मोड़ दिया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "37e5d174b8deb435"

@@ -3,7 +3,7 @@ slug: effort-justification
 lang: hi
 title: "प्रयास उचितकरण"
 summary: "हम अक्सर उस चीज़ की महत्वपूर्णता बढ़ाते हैं जिसके लिए हमें बहुत अधिक खर्च या मेहनत करनी पड़ी, ताकि हम उस प्रयास को सही ठहरा सकें।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ae1394b94b5ea7be"

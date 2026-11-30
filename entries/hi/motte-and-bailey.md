@@ -3,7 +3,7 @@ slug: motte-and-bailey
 lang: hi
 title: "मोट-एंड-बेले"
 summary: "हम एक मजबूत और विवादास्पद तर्क की रक्षा करते हैं, फिर जैसे ही उस पर आक्रमण किया जाता है, हम एक साधारण संस्करण पर लौट आते हैं, बिना इस परिवर्तन को स्वीकारे।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "afa0f9bd6d441bf2"

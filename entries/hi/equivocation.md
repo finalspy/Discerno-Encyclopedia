@@ -3,7 +3,7 @@ slug: equivocation
 lang: hi
 title: "द्व्यर्थकता दोष"
 summary: "एक तर्क के दौरान एक ही शब्द को दो अलग-अलग अर्थों में इस्तेमाल किया जाता है, जिससे वह मान्य प्रतीत होता है, जबकि वास्तव में वह मान्य नहीं है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7e58ab30178c455c"

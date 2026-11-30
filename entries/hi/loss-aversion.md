@@ -3,7 +3,7 @@ slug: loss-aversion
 lang: hi
 title: "हानि प्रतिकूलता"
 summary: "हानि का प्रभाव, समान राशि के लाभ की तुलना में, निर्णयों पर अधिक गहरा होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "76fb932e72816820"

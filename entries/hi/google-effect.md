@@ -4,7 +4,7 @@ lang: hi
 title: "गूगल प्रभाव"
 synonyms: ["डिजिटल स्मृति हानि"]
 summary: "हम वह जानकारी कम अच्छी तरह से याद रखते हैं, जिसके बारे में हमें पता है कि उसे ऑनलाइन पुनः प्राप्त किया जा सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "76ffb9ff4eeb6900"

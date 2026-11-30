@@ -3,7 +3,7 @@ slug: poisoning-the-well
 lang: hi
 title: "कूप विषाक्त करना"
 summary: "किसी व्यक्ति या स्रोत को पहले से ही अविश्वसनीय या अपमानित कर दिया जाता है, ताकि उसके बाद जो भी वह कहे, उसे गलत या नकारात्मक रूप से लिया जाए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7d236a9d8542349a"

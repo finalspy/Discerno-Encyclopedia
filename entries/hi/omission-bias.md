@@ -3,7 +3,7 @@ slug: omission-bias
 lang: hi
 title: "चूक पूर्वाग्रह"
 summary: "किसी कार्रवाई से होने वाले नुकसान को उसी नुकसान से बदतर माना जाता है जो किसी अकार्रवाई से होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7e76f3ee31436594"

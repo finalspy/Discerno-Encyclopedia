@@ -3,7 +3,7 @@ slug: exaggeration-minimisation
 lang: hi
 title: "अतिशयोक्ति और न्यूनता"
 summary: "किसी तथ्य को उसकी वास्तविकता से बहुत अधिक या बहुत कम महत्वपूर्ण प्रस्तुत किया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "dee5ae0332ff3372"

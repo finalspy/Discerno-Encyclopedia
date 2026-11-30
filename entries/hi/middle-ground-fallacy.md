@@ -4,7 +4,7 @@ lang: hi
 title: "मध्यम पथ तर्क"
 synonyms: ["मध्यमता की ओर तर्क"]
 summary: "यह माना जाता है कि सत्य अनिवार्य रूप से दो स्थितियों के बीच स्थित होता है, चाहे दोनों पक्षों के प्रमाण कुछ भी हों।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "bac2d887f7801d96"

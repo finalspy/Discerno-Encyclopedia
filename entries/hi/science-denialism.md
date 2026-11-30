@@ -4,7 +4,7 @@ lang: hi
 title: "विज्ञान अस्वीकारवाद"
 synonyms: ["अस्वीकारवाद", "विज्ञान अस्वीकार"]
 summary: "किसी असुविधाजनक माने गए विषय पर वैज्ञानिक तर्कों के बजाय वाक्चातुर्य के सहारे ठोस प्रमाणों को नकारना।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "07d6deb1b73fc2f5"

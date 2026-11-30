@@ -3,7 +3,7 @@ slug: authoritarian-drift-stages
 lang: hi
 title: "अधिनायकवाद की ओर बढ़ने के चरण"
 summary: "दो अक्षों पर आधारित एक विश्लेषण ग्रिड, जो संकेतों की तीव्रता और वास्तविक बाध्यकारी शक्ति पर केंद्रित है, और यह राजनीति विज्ञान के मॉडलों पर आधारित है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "de092d487b83f0c6"

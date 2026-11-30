@@ -3,7 +3,7 @@ slug: ultimate-attribution-error
 lang: hi
 title: "चरम आरोपण त्रुटि"
 summary: "हम अपने समूह की गलतियों को परिस्थितियों से जोड़ते हैं और दूसरे समूहों की गलतियों को उनकी प्रकृति से, और सफलताओं के मामले में इसका उल्टा होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "da4130f2aa02fb10"

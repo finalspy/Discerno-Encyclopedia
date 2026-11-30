@@ -3,7 +3,7 @@ slug: absent-mindedness
 lang: hi
 title: "ध्यानहीनता"
 summary: "ध्यान कहीं और होना इस बात का कारण बनता है कि कोई जानकारी याद न रहे, या हम वह कार्य भूल जाएं जिसे करने की योजना बनाई थी।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4d3f380a8ef1c22a"

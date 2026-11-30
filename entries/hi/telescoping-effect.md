@@ -3,7 +3,7 @@ slug: telescoping-effect
 lang: hi
 title: "टेलीस्कोपिंग प्रभाव"
 summary: "हम अक्सर घटनाओं को समय के सही क्रम में नहीं पहचान पाते हैं; हाल की घटनाएं पुरानी लगती हैं और पुरानी घटनाएं हाल की।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "03846fd462a0635b"

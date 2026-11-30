@@ -3,7 +3,7 @@ slug: cross-race-effect
 lang: hi
 title: "क्रॉस-रेस प्रभाव"
 summary: "जिन लोगों के साथ हम सबसे अधिक समय बिताते हैं, उनसे भिन्न मूल के लोगों के चेहरे हमें कम अच्छी तरह पहचानने में सक्षम होते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e62a494f6980ca4b"

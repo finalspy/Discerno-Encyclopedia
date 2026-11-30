@@ -3,7 +3,7 @@ slug: leveling-and-sharpening
 lang: hi
 title: "स्तर समतल करना और तीखा करना"
 summary: "कोई कहानी आगे सुनाते समय कुछ विवरण छूट जाते हैं और कुछ पर ज़ोर बढ़ जाता है, जिससे वह हर बार आगे बढ़ते हुए बदलती जाती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "352eaedb3525fea8"

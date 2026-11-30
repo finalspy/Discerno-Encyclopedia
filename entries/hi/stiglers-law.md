@@ -3,7 +3,7 @@ slug: stiglers-law
 lang: hi
 title: "स्टिगलर का नामकरण नियम"
 summary: "कोई भी वैज्ञानिक खोज उस व्यक्ति के नाम पर नहीं होती है जिसने उसे सबसे पहले किया था।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "28964a9d5d18290d"

@@ -3,7 +3,7 @@ slug: law-of-truly-large-numbers
 lang: hi
 title: "अत्यंत बड़ी संख्याओं का नियम"
 summary: "पर्याप्त अवसरों के साथ, कोई भी अत्यंत दुर्लभ घटना अंततः कहीं न कहीं घटित हो जाती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "82b323c1a9ef49f5"

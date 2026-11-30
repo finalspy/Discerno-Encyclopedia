@@ -3,7 +3,7 @@ slug: processing-difficulty-effect
 lang: hi
 title: "प्रसंस्करण कठिनाई प्रभाव"
 summary: "समझने में थोड़ी अधिक कठिनाई वाली जानकारी, यदि वह समझी जाती है, तो बेहतर याद रहती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4fb149b9e2366475"

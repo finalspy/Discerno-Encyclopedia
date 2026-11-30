@@ -3,7 +3,7 @@ slug: restraint-bias
 lang: hi
 title: "संयम पूर्वाग्रह"
 summary: "हम अक्सर अपनी प्रतिरोध क्षमता को, किसी प्रलोभन के सामने, अधिक अनुमानित करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c464375e9d1ed8a6"

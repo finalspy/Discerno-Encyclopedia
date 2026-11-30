@@ -4,7 +4,7 @@ lang: hi
 title: "मात्र संपर्क प्रभाव"
 synonyms: ["परिचितता प्रभाव"]
 summary: "किसी उत्तेजना को बार-बार देखने या अनुभव करने का ही तथ्य उसे अधिक आकर्षक बना देता है, भले ही उसके पक्ष में कोई तर्क न हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d0e4d011ba5c0ac7"

@@ -3,7 +3,7 @@ slug: reactive-devaluation
 lang: hi
 title: "प्रतिक्रियात्मक मूल्यह्रास"
 summary: "हमारी नज़रों में, किसी प्रस्ताव का मूल्य तब घट जाता है जब वह किसी प्रतिद्वंद्वी से आता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2f116c64b2861c73"

@@ -3,7 +3,7 @@ slug: mood-congruent-memory
 lang: hi
 title: "मूड-संगत स्मृति पूर्वाग्रह"
 summary: "हम उन सूचनाओं को अधिक आसानी से याद रखते हैं जो हमारी वर्तमान मनोदशा से मेल खाती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "dc06c4d192ca8b78"

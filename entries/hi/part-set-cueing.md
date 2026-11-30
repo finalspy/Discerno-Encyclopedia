@@ -3,7 +3,7 @@ slug: part-set-cueing
 lang: hi
 title: "आंशिक-सेट संकेतन"
 summary: "सूची का एक हिस्सा सूचक के रूप में मिलना शेष भाग की याददाश्त को नुकसान पहुंचा सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "62b3683e66564789"

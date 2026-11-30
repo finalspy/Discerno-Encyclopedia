@@ -4,7 +4,7 @@ lang: hi
 title: "दरवाज़े में पैर रखने की तकनीक"
 synonyms: ["दरवाज़े में पैर"]
 summary: "पहले एक छोटी सहमति लेना, ताकि बाद में बड़ा अनुरोध स्वीकार कराना आसान हो जाए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7428bc0b73a7f0bd"

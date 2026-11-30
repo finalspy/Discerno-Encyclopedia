@@ -3,7 +3,7 @@ slug: affective-polarization
 lang: hi
 title: "भावनात्मक ध्रुवीकरण"
 summary: "राजनीतिक समूहों के बीच बढ़ती हुई दुश्मनी, जो उनके विचारों के अंतर से भिन्न है, और जिसका विकास देश के अनुसार भिन्न होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "329bf30d55383986"

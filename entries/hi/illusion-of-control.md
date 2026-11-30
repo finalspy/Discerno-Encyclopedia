@@ -3,7 +3,7 @@ slug: illusion-of-control
 lang: hi
 title: "नियंत्रण का भ्रम"
 summary: "हम अक्सर उन घटनाओं को प्रभावित करने की अपनी क्षमता को अत्यधिक महत्व देते हैं, जो मुख्य रूप से संयोग पर निर्भर करती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ad90b1add4d360e4"

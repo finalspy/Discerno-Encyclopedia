@@ -3,7 +3,7 @@ slug: appeal-to-emotion
 lang: hi
 title: "भावनात्मक अपील"
 summary: "हम एक भावना को जगाकर किसी निष्कर्ष को स्वीकार कराने का प्रयास करते हैं, जबकि उसे सही ढंग से समर्थन देने के लिए तर्कों की आवश्यकता होती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "1356229e4197057d"

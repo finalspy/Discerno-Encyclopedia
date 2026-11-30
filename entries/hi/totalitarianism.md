@@ -4,7 +4,7 @@ lang: hi
 title: "सर्वसत्तावाद"
 synonyms: ["कुपोलित शासन"]
 summary: "सत्ता का वह रूप जो आधिकारिक विचारधारा, आतंक और सूचना पर एकाधिकार के ज़रिए पूरे समाज को नियंत्रित करने का दावा करता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2fcb6172e3164424"

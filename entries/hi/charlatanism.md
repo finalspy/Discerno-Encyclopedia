@@ -4,7 +4,7 @@ lang: hi
 title: "नीमहकीमी"
 synonyms: ["धोखाड़ी"]
 summary: "ऐसा ज्ञान, कौशल या उपचार होने का दावा करना जो वास्तव में पास नहीं है, आमतौर पर उससे लाभ उठाने के लिए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b95dad5fe3d40165"

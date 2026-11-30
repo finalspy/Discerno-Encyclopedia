@@ -3,7 +3,7 @@ slug: cryptomnesia
 lang: hi
 title: "क्रिप्टोमनेसिया"
 summary: "हम अक्सर एक पुरानी याद को नया विचार मान लेते हैं, जिसकी उत्पत्ति या स्रोत की पहचान हम अब नहीं कर पाते।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "122ab3d24b82e37f"

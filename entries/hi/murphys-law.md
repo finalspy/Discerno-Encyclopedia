@@ -3,7 +3,7 @@ slug: murphys-law
 lang: hi
 title: "मर्फी का नियम"
 summary: "वह प्रचलित कहावत कि जो कुछ भी गलत हो सकता है, वह गलत हो जाएगा, वैज्ञानिक अर्थ में कोई नियम नहीं है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "55434550d54f2190"

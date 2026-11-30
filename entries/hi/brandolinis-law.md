@@ -4,7 +4,7 @@ lang: hi
 title: "ब्रांडोलीनी का नियम"
 synonyms: ["बुलशिट असमेट्री सिद्धांत"]
 summary: "गलत कथन को खंडित करने में उसे प्रस्तुत करने की तुलना में बहुत अधिक प्रयास लगते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "5f6688cac86b7313"

@@ -3,7 +3,7 @@ slug: levels-of-processing
 lang: hi
 title: "प्रोसेसिंग स्तर प्रभाव"
 summary: "जो जानकारी गहराई से और उसके अर्थ के संदर्भ में प्रोसेस की जाती है, उसे सतही रूप से प्रोसेस की गई जानकारी की तुलना में बेहतर याद रखा जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b36ad6b052c4b044"

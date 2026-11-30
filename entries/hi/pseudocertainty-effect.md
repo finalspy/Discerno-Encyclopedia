@@ -3,7 +3,7 @@ slug: pseudocertainty-effect
 lang: hi
 title: "छद्म-निश्चितता प्रभाव"
 summary: "प्रक्रिया के किसी एक चरण में निश्चित माना जाने वाला परिणाम, वास्तविक रूप से निश्चित माना जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "787bfe18c8addba4"

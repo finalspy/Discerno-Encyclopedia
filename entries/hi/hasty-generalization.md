@@ -4,7 +4,7 @@ lang: hi
 title: "शीघ्रता से सामान्यीकरण"
 synonyms: ["असंगत सामान्यीकरण"]
 summary: "कम संख्या में मामलों या प्रतिनिधि न होने वाले मामलों से एक सामान्य नियम निकाला जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "8d769fc097f7f0b7"

@@ -3,7 +3,7 @@ slug: attentional-bias
 lang: hi
 title: "ध्यान पूर्वाग्रह"
 summary: "कुछ उत्तेजनाएँ अन्य की तुलना में अधिक ध्यान आकर्षित करती हैं, विशेष रूप से वे जो हमारी वर्तमान चिंताओं या भावनाओं से जुड़ी होती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "288ecd548b95bb18"

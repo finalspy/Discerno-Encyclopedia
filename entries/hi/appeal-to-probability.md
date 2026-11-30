@@ -3,7 +3,7 @@ slug: appeal-to-probability
 lang: hi
 title: "संभावना की अपील"
 summary: "हम किसी बात के होने या सत्य होने की पुष्टि इसलिए करते हैं क्योंकि वह केवल संभव है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "844724f8ed0353ce"

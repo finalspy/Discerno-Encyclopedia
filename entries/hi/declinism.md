@@ -3,7 +3,7 @@ slug: declinism
 lang: hi
 title: "गिरावटवाद"
 summary: "हम अक्सर वर्तमान को अतीत से बदतर मानकर यह मान लेते हैं कि कोई समाज, संस्था या पीढ़ी पतन की ओर बढ़ रही है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "71071fc77028a8e5"

@@ -3,7 +3,7 @@ slug: self-consistency-bias
 lang: hi
 title: "स्व-संगति पूर्वाग्रह"
 summary: "हम अपनी पुरानी राय और रवैयों को वास्तविकता की तुलना में अपनी वर्तमान राय के अधिक करीब याद करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "dc1454b70868bcd7"

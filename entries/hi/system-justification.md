@@ -3,7 +3,7 @@ slug: system-justification
 lang: hi
 title: "पद्धति उचितकरण"
 summary: "हम अक्सर स्थापित व्यवस्था की रक्षा करते हैं और उसे वैध मानते हैं, भले ही वह हमारे लिए नुकसानदेह हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d9547ddf1acdc943"

@@ -4,7 +4,7 @@ lang: hi
 title: "नवीनता की अपील"
 synonyms: ["नवीनता की ओर तर्क"]
 summary: "हम किसी विचार या उत्पाद को बेहतर मानते हैं क्योंकि वह नया है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6aa7ba78701088d7"

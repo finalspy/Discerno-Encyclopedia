@@ -3,7 +3,7 @@ slug: clickbait
 lang: hi
 title: "क्लिकबेट"
 summary: "शीर्षक या छवि सामग्री से अधिक वादा करती है, या क्लिक करने के लिए प्रेरित करने हेतु जानकारी को रोक लेती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7a80d6549bf4c132"

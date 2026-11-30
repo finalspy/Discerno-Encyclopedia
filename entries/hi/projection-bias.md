@@ -3,7 +3,7 @@ slug: projection-bias
 lang: hi
 title: "प्रक्षेपण पूर्वाग्रह"
 summary: "हम मानते हैं कि हमारी भविष्य की रुचियाँ और ज़रूरतें आज जैसी ही होंगी।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "30d1b9d018133744"

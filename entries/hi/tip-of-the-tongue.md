@@ -3,7 +3,7 @@ slug: tip-of-the-tongue
 lang: hi
 title: "जिह्वा-की-नोक प्रभाव"
 summary: "हम किसी शब्द को याद नहीं कर पाते, हालाँकि हमें लगता है कि हम उसे जानते हैं और बोलने ही वाले हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b884242abb2fa856"

@@ -3,7 +3,7 @@ slug: implicit-stereotypes
 lang: hi
 title: "अंतर्निहित स्टीरियोटाइप"
 summary: "एक विवादित सैद्धांतिक ढाँचे के अनुसार, रूढ़ धारणाएँ व्यक्ति के पूरी तरह जागरूक हुए बिना उसके निर्णयों को प्रभावित कर सकती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a8cc9b9e64482cef"

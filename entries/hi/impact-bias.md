@@ -3,7 +3,7 @@ slug: impact-bias
 lang: hi
 title: "प्रभाव पूर्वाग्रह"
 summary: "हम अक्सर भविष्य के किसी घटना के बाद जो अनुभव होगा, उसकी तीव्रता और अवधि को अधिक अनुमानित करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "445f2801d1f1ad32"

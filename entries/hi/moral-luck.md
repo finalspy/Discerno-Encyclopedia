@@ -3,7 +3,7 @@ slug: moral-luck
 lang: hi
 title: "नैतिक भाग्य"
 summary: "अक्सर लोगों को उनके किए कार्यों के आधार पर नहीं, बल्कि उन परिणामों के आधार पर निर्णय किया जाता है, जो आंशिक रूप से संयोग पर निर्भर करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ebf7db1a3adbcf67"

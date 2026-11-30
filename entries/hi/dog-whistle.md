@@ -4,7 +4,7 @@ lang: hi
 title: "डॉग व्हिसल"
 synonyms: ["कोडेड संदेश"]
 summary: "ऊपर से निर्दोष दिखने वाले ऐसे वाक्यांश का उपयोग करना जो जानकार श्रोताओं तक दूसरा अर्थ पहुँचाता है, और इनकार की गुंजाइश भी बनी रहती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f4ab31cf5610c359"

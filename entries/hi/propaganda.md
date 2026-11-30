@@ -3,7 +3,7 @@ slug: propaganda
 lang: hi
 title: "प्रचार"
 summary: "एक व्यवस्थित संचार, जिसका उद्देश्य किसी दर्शक-श्रोता वर्ग के रुझानों को दिशा प्रदान करना होता है, अक्सर ऐसे तरीकों के माध्यम से जो आलोचनात्मक विश्लेषण की क्षमता को सीमित करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d1746a179a74bb95"

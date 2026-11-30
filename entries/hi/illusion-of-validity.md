@@ -3,7 +3,7 @@ slug: illusion-of-validity
 lang: hi
 title: "मान्यता का भ्रम"
 summary: "जैसे ही उपलब्ध जानकारी आपस में सुसंगत लगती है, हम अपनी भविष्यवाणियों की सटीकता को बढ़ा-चढ़ाकर आँकते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "44cfb6db901fd7d5"

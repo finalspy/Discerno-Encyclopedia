@@ -3,7 +3,7 @@ slug: memory-inhibition
 lang: hi
 title: "स्मृति निषेध"
 summary: "कुछ जानकारी को याद रखना, निकटवर्ती जानकारी को पुनर्स्मरण करना कठिन बना सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "9429557ff633cb99"

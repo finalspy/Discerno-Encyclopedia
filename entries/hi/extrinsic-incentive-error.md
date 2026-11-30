@@ -3,7 +3,7 @@ slug: extrinsic-incentive-error
 lang: hi
 title: "बाह्य प्रोत्साहन पूर्वाग्रह"
 summary: "हम मानते हैं कि दूसरे मुख्य रूप से बाहरी पुरस्कारों से प्रेरित होते हैं, जबकि खुद को अधिक उच्च कारणों से प्रेरित मानते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "041febe1d0dae81b"

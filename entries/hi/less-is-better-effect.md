@@ -3,7 +3,7 @@ slug: less-is-better-effect
 lang: hi
 title: "कम-है-बेहतर प्रभाव"
 summary: "अकेले मूल्यांकन में, एक छोटी या सस्ती विकल्प को वस्तुतः बेहतर विकल्प से अधिक पसंद किया जा सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "289738ffa11ae431"

@@ -4,7 +4,7 @@ lang: hi
 title: "स्रोत भ्रम"
 synonyms: ["स्रोत आरोपण त्रुटि"]
 summary: "हम किसी जानकारी को याद रखते हैं, लेकिन यह भूल जाते हैं कि वह कहाँ से मिली थी।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2a286bf1dbb0f4d0"

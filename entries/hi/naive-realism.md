@@ -3,7 +3,7 @@ slug: naive-realism
 lang: hi
 title: "भोला यथार्थवाद"
 summary: "हम मानते हैं कि हम दुनिया को उसकी वास्तविकता के अनुसार देख रहे हैं, इस कारण वे लोग जो इसे अलग ढंग से देखते हैं, अज्ञानी, अतार्किक या पक्षपाती प्रतीत होते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7536e5917dfa6aed"

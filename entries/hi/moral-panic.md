@@ -3,7 +3,7 @@ slug: moral-panic
 lang: hi
 title: "नैतिक आतंक"
 summary: "समाज के मूल्यों के लिए एक खतरा माने जाने वाले किसी घटनाक्रम के प्रति एक असमान और अत्यधिक सामूहिक प्रतिक्रिया।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ec6e4c1c9594a935"

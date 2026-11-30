@@ -4,7 +4,7 @@ lang: hi
 title: "वॉन रेस्टोर्फ प्रभाव"
 synonyms: ["पृथक्करण प्रभाव"]
 summary: "किसी समूह से अलग दिखने वाला तत्व अन्य तत्वों की तुलना में अधिक अच्छी तरह याद रहता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "35e6446c67119f11"

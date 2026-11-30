@@ -4,7 +4,7 @@ lang: hi
 title: "दुर्लभता सिद्धांत"
 synonyms: ["कृत्रिम कमी"]
 summary: "किसी प्रस्ताव को दुर्लभ, समय-सीमित या अंततः समाप्त होने वाला प्रस्तुत करके उसकी आकर्षकता को बढ़ाया जा सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "64d4f4b498461bc8"

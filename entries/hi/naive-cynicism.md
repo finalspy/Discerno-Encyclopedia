@@ -3,7 +3,7 @@ slug: naive-cynicism
 lang: hi
 title: "भोला निंदावाद"
 summary: "हम अक्सर यह मान लेते हैं कि दूसरे लोग वास्तविकता से अधिक पक्षपाती और स्वार्थी हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "3363cd33ab55d51a"

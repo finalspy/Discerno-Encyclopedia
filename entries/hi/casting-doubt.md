@@ -3,7 +3,7 @@ slug: casting-doubt
 lang: hi
 title: "संदेह उत्पन्न करना"
 summary: "कुछ संदेहों को अंदाज़े के रूप में प्रस्तुत करके, बिना किसी प्रमाण के, किसी व्यक्ति या सूचना की विश्वसनीयता को कमज़ोर किया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e3a1c6ecb7acc9f1"

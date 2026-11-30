@@ -4,7 +4,7 @@ lang: hi
 title: "चक्राकार तर्क"
 synonyms: ["प्रश्न का आधार मान लेना"]
 summary: "इसकी प्रारंभिक धारणाओं में वही माना जाता है जिसे सिद्ध करने का दावा किया जाता है, जिससे तर्क कुछ भी सिद्ध नहीं करता।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f0d60ea8cd2624d5"

@@ -3,7 +3,7 @@ slug: overconfidence-effect
 lang: hi
 title: "अति-आत्मविश्वास प्रभाव"
 summary: "हम अपने निर्णयों और ज्ञान पर उससे अधिक भरोसा करते हैं जितना उनकी सटीकता उचित ठहराती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d57349b63254c822"

@@ -4,7 +4,7 @@ lang: hi
 title: "बकरा बलि"
 synonyms: ["बकरा बलिदान"]
 summary: "वास्तविक कठिनाइयों की जिम्मेदारी किसी समूह पर डालकर गुस्से को मोड़ना और अन्य लोगों को एकजुट करना।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b6127718725d8968"

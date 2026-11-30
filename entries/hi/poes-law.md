@@ -3,7 +3,7 @@ slug: poes-law
 lang: hi
 title: "पो का नियम"
 summary: "लेखक के इरादे का स्पष्ट संकेत न हो, तो किसी चरम दृष्टिकोण की पैरोडी को उसके सच्चे रूप से अलग करना असंभव है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a162e3aaf3517a8f"

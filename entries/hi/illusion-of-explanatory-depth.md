@@ -3,7 +3,7 @@ slug: illusion-of-explanatory-depth
 lang: hi
 title: "व्याख्यात्मक गहराई का भ्रम"
 summary: "हम अक्सर यह मान लेते हैं कि हम चीज़ों के कार्यप्रणाली को बहुत अच्छी तरह समझते हैं, जब तक कि हमें उसे स्पष्ट करने की आवश्यकता न पड़े।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "5bbd6aa1ca76e620"

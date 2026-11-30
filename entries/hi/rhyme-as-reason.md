@@ -4,7 +4,7 @@ lang: hi
 title: "अनुप्रास-कारण प्रभाव"
 synonyms: ["अनुप्रास प्रभाव"]
 summary: "जो कथन छंद में होता है या सुनने में अच्छा लगता है, वह उसी विचार के अन्य रूपों की तुलना में अधिक सत्य प्रतीत होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c7f4a5d166b650e5"

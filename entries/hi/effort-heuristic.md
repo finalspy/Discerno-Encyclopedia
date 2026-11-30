@@ -3,7 +3,7 @@ slug: effort-heuristic
 lang: hi
 title: "प्रयास हेरिस्टिक"
 summary: "किसी कार्य की गुणवत्ता या मूल्य उस प्रयास के आधार पर निर्धारित किया जाता है जो उसमें लगाया गया प्रतीत होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "024bf942327f5019"

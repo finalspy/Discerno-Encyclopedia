@@ -3,7 +3,7 @@ slug: social-comparison-bias
 lang: hi
 title: "सामाजिक तुलना पूर्वाग्रह"
 summary: "हम उन लोगों को बढ़ावा देने से बचते हैं जो हमें उन मानदंडों में पार कर सकते हैं जो हमारी पहचान को परिभाषित करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e8343b5ff0aede56"

@@ -4,7 +4,7 @@ lang: hi
 title: "विरोध का दमन"
 synonyms: ["विरोध की दमन"]
 summary: "बल, सेंसरशिप या सामाजिक दबाव के माध्यम से आलोचनात्मक आवाज़ों को दबाना और उन संस्थाओं को कमजोर करना जो आलोचना की अनुमति देती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "5524e1a0f4e2360c"

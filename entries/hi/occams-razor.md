@@ -3,7 +3,7 @@ slug: occams-razor
 lang: hi
 title: "ओकम का उस्तरा"
 summary: "समान व्याख्यात्मक क्षमता के साथ, वह परिकल्पना पसंद की जानी चाहिए जो सबसे कम तत्वों पर निर्भर करती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b17e5d28b8ba940d"

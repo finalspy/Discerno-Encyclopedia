@@ -3,7 +3,7 @@ slug: rosy-retrospection
 lang: hi
 title: "अतीत का गुलाबी स्मरण"
 summary: "हम अतीत के घटनाओं को उस समय की तुलना में अधिक सुखद याद करते हैं, जब वे वास्तव में घटित हो रहे थे।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b48f85f3a4b941ac"

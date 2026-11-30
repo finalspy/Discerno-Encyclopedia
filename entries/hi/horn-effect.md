@@ -4,7 +4,7 @@ lang: hi
 title: "हॉर्न प्रभाव"
 synonyms: ["नकारात्मक हैलो प्रभाव", "उल्टा हेलो प्रभाव"]
 summary: "किसी नकारात्मक माने गए गुण का असर उन गुणों के मूल्यांकन पर भी पड़ता है जिनका उससे कोई संबंध नहीं है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6b7846a6d4c629a7"

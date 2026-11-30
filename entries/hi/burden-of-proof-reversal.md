@@ -4,7 +4,7 @@ lang: hi
 title: "प्रमाण की ज़िम्मेदारी का उल्टा पलटना"
 synonyms: ["अज्ञानता की अपील", "प्रमाण की ज़िम्मेदारी"]
 summary: "यह मांग करना कि दूसरा व्यक्ति साबित करे कि कथन गलत है, बजाय इसके कि आप स्वयं उसे सही साबित करें।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c257e6c8d120b5bc"

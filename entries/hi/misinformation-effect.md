@@ -3,7 +3,7 @@ slug: misinformation-effect
 lang: hi
 title: "मिसइन्फॉर्मेशन प्रभाव"
 summary: "कोई भी सूचना जो किसी घटना के बाद प्राप्त होती है, उस घटना के बारे में हमारी याददाश्त को बदल देती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "87f8f44db27b551d"

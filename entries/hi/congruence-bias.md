@@ -3,7 +3,7 @@ slug: congruence-bias
 lang: hi
 title: "संगतता पूर्वाग्रह"
 summary: "हम किसी परिकल्पना का परीक्षण करते हैं, बिना अन्य व्याख्याओं का परीक्षण किए, केवल उसकी पुष्टि करने वाले प्रत्यक्ष प्रमाणों की खोज करके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7e489493164ab9c1"

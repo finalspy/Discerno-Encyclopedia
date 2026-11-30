@@ -3,7 +3,7 @@ slug: focusing-effect
 lang: hi
 title: "फोकसिंग प्रभाव"
 summary: "जब हम किसी स्थिति के परिणामों की भविष्यवाणी करते हैं, तो हम अक्सर उस स्थिति के केवल एक पहलू को अत्यधिक महत्व देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c3b1455367e7406d"

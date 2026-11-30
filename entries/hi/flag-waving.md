@@ -3,7 +3,7 @@ slug: flag-waving
 lang: hi
 title: "ध्वज-लहराना"
 summary: "किसी समूह के गर्व, पहचान या हितों का हवाला देकर किसी स्थिति को सही ठहराया जाता है, तर्कों के बजाय।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f43ab6318534682f"

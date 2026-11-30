@@ -3,7 +3,7 @@ slug: information-bias
 lang: hi
 title: "सूचना पूर्वाग्रह"
 summary: "जब अतिरिक्त जानकारी निर्णय में कोई बदलाव नहीं लाएगी, तब भी हम उसे खोजते रहते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "69fc0760f501e20f"

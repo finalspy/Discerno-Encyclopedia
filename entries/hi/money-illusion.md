@@ -3,7 +3,7 @@ slug: money-illusion
 lang: hi
 title: "पैसों का भ्रम"
 summary: "हम पैसे के नाममात्र राशियों पर विचार करते हैं, जबकि मुद्रास्फीति को ध्यान में रखना भूल जाते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d5da9f073346ad61"

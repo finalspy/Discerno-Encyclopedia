@@ -4,7 +4,7 @@ lang: hi
 title: "संदर्भ प्रभाव"
 synonyms: ["संकेत-निर्भर भूलना"]
 summary: "जब हम उसी संदर्भ में होते हैं जहाँ हमने कोई जानकारी सीखी थी, तो हम उसे बेहतर याद रखते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7e54ad6a2725f1a2"

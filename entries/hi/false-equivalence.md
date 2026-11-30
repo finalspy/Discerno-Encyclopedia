@@ -3,7 +3,7 @@ slug: false-equivalence
 lang: hi
 title: "मिथ्या समतुल्यता"
 summary: "हम दो स्थितियों को समतुल्य मानते हैं क्योंकि उनमें एक विशेषता साझा होती है, जबकि वे उन अंतरों को नज़रअंदाज़ कर देते हैं जो महत्वपूर्ण होते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "86d88210e821bbc2"

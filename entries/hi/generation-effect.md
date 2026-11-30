@@ -3,7 +3,7 @@ slug: generation-effect
 lang: hi
 title: "उत्पादन प्रभाव"
 summary: "वह जानकारी जो हमने स्वयं बनाई है, उसे उस जानकारी की तुलना में बेहतर याद रखा जाता है जिसे हमने केवल पढ़ा है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "268787e8ea549ccb"

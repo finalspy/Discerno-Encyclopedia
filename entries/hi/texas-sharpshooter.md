@@ -3,7 +3,7 @@ slug: texas-sharpshooter
 lang: hi
 title: "टेक्सास शार्पशूटर तर्क"
 summary: "हम बाद में डेटा में एक पैटर्न की पहचान करते हैं, फिर उसे ऐसे प्रस्तुत करते हैं जैसे कि वह पहले से ही पूर्वानुमानित था।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b04ecef515b3e653"

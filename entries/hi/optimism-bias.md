@@ -3,7 +3,7 @@ slug: optimism-bias
 lang: hi
 title: "आशावाद पूर्वाग्रह"
 summary: "हम अच्छी चीज़ों के हमारे साथ होने की संभावना को अत्यधिक महत्व देते हैं, और बुरी चीज़ों की संभावना को कम महत्व देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "0d4a4c3ae69ab142"

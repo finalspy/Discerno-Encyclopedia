@@ -4,7 +4,7 @@ lang: hi
 title: "बरनम प्रभाव"
 synonyms: ["फोरर प्रभाव", "विषयवादी सत्यापन"]
 summary: "हम अपनी एक अस्पष्ट और लगभग सभी लोगों पर लागू होने वाली वर्णन को अत्यंत सटीक मान लेते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "442bb9d666d04aef"

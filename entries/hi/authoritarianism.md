@@ -4,7 +4,7 @@ lang: hi
 title: "अधिनायकवाद"
 synonyms: ["स्वतंत्रतावाद"]
 summary: "द्विअर्थी शब्द, एक शासन प्रणाली का प्रकार, और दूसरों के प्रति अधीनता, असहमति की असहिष्णुता और आक्रामकता की मनोवैज्ञानिक प्रवृत्ति।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c8ddaedc68190aa2"

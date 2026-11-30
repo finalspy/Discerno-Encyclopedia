@@ -3,7 +3,7 @@ slug: pareidolia
 lang: hi
 title: "पैरेडोलिया"
 summary: "हम अस्पष्ट या यादृच्छिक उत्तेजनाओं में एक परिचित रूप, अक्सर एक चेहरा, पहचान लेते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "3876c384874ff2f1"

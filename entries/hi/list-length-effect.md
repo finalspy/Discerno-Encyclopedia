@@ -3,7 +3,7 @@ slug: list-length-effect
 lang: hi
 title: "सूची-लंबाई प्रभाव"
 summary: "जितनी लंबी सूची होती है, उतना ही कम अनुपात में तत्वों को याद रखा जाता है, भले ही याद रखे गए तत्वों की संख्या बढ़ती हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d307942b716b4c48"

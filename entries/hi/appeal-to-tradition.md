@@ -4,7 +4,7 @@ lang: hi
 title: "परंपरा की अपील"
 synonyms: ["प्राचीनता की ओर तर्क"]
 summary: "हम किसी अभ्यास या विचार को केवल इसलिए स्वीकार करते हैं क्योंकि वह लंबे समय से मौजूद है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "27eb7a207f4a35bd"

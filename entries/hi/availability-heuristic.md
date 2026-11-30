@@ -4,7 +4,7 @@ lang: hi
 title: "उपलब्धता ह्यूरिस्टिक"
 synonyms: ["उपलब्धता पूर्वाग्रह"]
 summary: "हम किसी घटना की आवृत्ति या संभाव्यता का आकलन इस बात से करते हैं कि उदाहरण हमारे मन में कितनी आसानी से आते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "26999326bbc35b09"

@@ -3,7 +3,7 @@ slug: ambiguity-effect
 lang: hi
 title: "अस्पष्टता प्रभाव"
 summary: "चाहे वास्तविक लाभ कुछ भी हो, ज्ञात संभाव्यता वाली विकल्प को अज्ञात संभाव्यता वाले विकल्प से अधिक पसंद किया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "37406f7b5fdcdef5"

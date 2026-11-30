@@ -3,7 +3,7 @@ slug: curse-of-knowledge
 lang: hi
 title: "ज्ञान का शाप"
 summary: "जब हमें किसी चीज़ का पता होता है, तो हमें कल्पना करने में कठिनाई होती है कि उसे न जानना कैसा अनुभव होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "9a0613d367a427aa"

@@ -3,7 +3,7 @@ slug: pseudoscience
 lang: hi
 title: "छद्म-विज्ञान"
 summary: "वैज्ञानिक रूप से प्रस्तुत किए गए कथनों का समूह, जो विज्ञान द्वारा संभाले जाने वाले क्षेत्र में होते हैं, परंतु वैज्ञानिक आवश्यकताओं का पालन नहीं करते।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c84eaa7acd082971"

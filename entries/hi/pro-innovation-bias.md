@@ -3,7 +3,7 @@ slug: pro-innovation-bias
 lang: hi
 title: "नवीनता-प्रतिष्ठा पूर्वाग्रह"
 summary: "माना जाता है कि किसी नवाचार को उसके सीमाओं और दुष्प्रभावों को नज़रअंदाज़ करते हुए, बिल्कुल वैसा ही व्यापक रूप से अपनाया जाना चाहिए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a02ab962625902b7"

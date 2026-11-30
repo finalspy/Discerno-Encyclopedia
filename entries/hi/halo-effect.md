@@ -3,7 +3,7 @@ slug: halo-effect
 lang: hi
 title: "हैलो प्रभाव"
 summary: "कुछ सामान्य प्रभाव, चाहे वह सकारात्मक हो या नकारात्मक, उन गुणों के मूल्यांकन पर भी असर डालता है जो उससे कोई संबंध नहीं रखते।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "fb31470d841e04d4"

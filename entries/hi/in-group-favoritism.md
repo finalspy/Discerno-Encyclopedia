@@ -4,7 +4,7 @@ lang: hi
 title: "अंतर्-समूह पक्षपात"
 synonyms: ["अंतर्-समूह पूर्वाग्रह"]
 summary: "हम अपने समूह के सदस्यों को प्राथमिकता देते हैं, भले ही वह समूह किसी मनमानी मानदंड पर आधारित हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2aa3e7a1f4b4459e"

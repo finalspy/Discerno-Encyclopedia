@@ -3,7 +3,7 @@ slug: subadditivity-effect
 lang: hi
 title: "उप-योगात्मकता प्रभाव"
 summary: "जब घटना के घटक विस्तार से वर्णित होते हैं, तो उस घटना को उसके घटकों के योग से कम संभावित माना जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "8763587a927c71c5"

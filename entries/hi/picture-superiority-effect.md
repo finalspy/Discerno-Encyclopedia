@@ -3,7 +3,7 @@ slug: picture-superiority-effect
 lang: hi
 title: "चित्र श्रेष्ठता प्रभाव"
 summary: "चित्र के रूप में दी गई जानकारी शब्दों में दी गई जानकारी की तुलना में बेहतर याद रहती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d42b8b16870d898b"

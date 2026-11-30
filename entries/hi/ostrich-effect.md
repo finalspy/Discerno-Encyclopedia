@@ -3,7 +3,7 @@ slug: ostrich-effect
 lang: hi
 title: "ओस्ट्रिच प्रभाव"
 summary: "हम अक्सर ऐसी जानकारी से बचते हैं जो हमें अप्रिय हो, भले ही वह हमारे लिए उपयोगी हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "35f2d3eacba977f3"

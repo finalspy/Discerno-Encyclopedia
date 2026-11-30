@@ -3,7 +3,7 @@ slug: functional-fixedness
 lang: hi
 title: "कार्यात्मक स्थिरता"
 summary: "हम किसी वस्तु को उसके सामान्य उपयोग के अलावा किसी अन्य उद्देश्य के लिए इस्तेमाल करने में कठिनाई महसूस करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "aae0ebcf8e6f717f"

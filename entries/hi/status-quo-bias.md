@@ -3,7 +3,7 @@ slug: status-quo-bias
 lang: hi
 title: "यथास्थिति पूर्वाग्रह"
 summary: "हम पसंद करते हैं कि चीज़ें वैसी ही रहें, भले ही कोई अन्य विकल्प कम से कम उतना ही अच्छा हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "712b1dea145f4a17"

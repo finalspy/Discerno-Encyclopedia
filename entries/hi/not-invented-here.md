@@ -3,7 +3,7 @@ slug: not-invented-here
 lang: hi
 title: "नॉट-इनवेंटेड-हियर सिंड्रोम"
 summary: "हम किसी विचार को अस्वीकार कर देते हैं या उसकी महत्वता कम कर देते हैं, केवल इसलिए क्योंकि वह हमारे समूह के बाहर से आया है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e3f55bc768a38306"

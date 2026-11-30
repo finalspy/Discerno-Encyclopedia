@@ -3,7 +3,7 @@ slug: genetic-fallacy
 lang: hi
 title: "आनुवंशिक तर्क"
 summary: "आइडिया को उसकी उत्पत्ति के आधार पर, न कि उसके समर्थन के आधार पर, निर्णय किया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "9ea147a74701ec81"

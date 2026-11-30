@@ -3,7 +3,7 @@ slug: denomination-effect
 lang: hi
 title: "मूल्य-वर्गीकरण प्रभाव"
 summary: "छोटे नोटों या सिक्कों में एक राशि को एक ही बड़े नोट में उसी राशि की तुलना में खर्च करना अधिक आसान होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7a65ff27c27579e6"

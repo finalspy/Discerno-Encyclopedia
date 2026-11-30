@@ -3,7 +3,7 @@ slug: authority-bias
 lang: hi
 title: "अधिकार पूर्वाग्रह"
 summary: "हम किसी अधिकारिक पद के व्यक्ति को, चाहे वह जो भी बोलें या मांगें, उसकी बातों या अनुरोधों की वास्तविक मूल्यवत्ता से स्वतंत्र रूप से अधिक विश्वास या आज्ञापालन देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "86d890f8dd19e186"

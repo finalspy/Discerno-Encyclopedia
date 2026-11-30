@@ -4,7 +4,7 @@ lang: hi
 title: "नेतृत्व की पूजा"
 synonyms: ["व्यक्तित्व की पूजा"]
 summary: "किसी नेता को अचूक या दैवी कृपा से भेजा हुआ बताना, ताकि उसकी आलोचना करना आंदोलन के साथ विश्वासघात माना जाए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6bd800505198fff3"

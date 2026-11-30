@@ -4,7 +4,7 @@ lang: hi
 title: "व्यक्ति-आधारित तर्क"
 synonyms: ["व्यक्ति पर हमला"]
 summary: "किसी तर्क का खंडन करने के बजाय, उस व्यक्ति पर हमला करके तर्क को अस्वीकार करना, जो उस तर्क को प्रस्तुत कर रहा है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6bba797742e26ef5"

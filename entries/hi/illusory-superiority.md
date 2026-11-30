@@ -4,7 +4,7 @@ lang: hi
 title: "भ्रामक श्रेष्ठता"
 synonyms: ["लेक वोबेगन प्रभाव"]
 summary: "हम अक्सर खुद को औसत से बेहतर मानते हैं, चाहे वह किसी गुण या कौशल के मामले में हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "cf2f240af6d6530d"

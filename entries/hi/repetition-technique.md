@@ -3,7 +3,7 @@ slug: repetition-technique
 lang: hi
 title: "पुनरावृत्ति"
 summary: "एक ही बात को बार-बार दोहराया जाता है, जिससे वह परिचित लगती है और इसलिए अधिक विश्वसनीय मानी जाती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "5974b731c9d4f9da"

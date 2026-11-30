@@ -3,7 +3,7 @@ slug: confirmation-bias
 lang: hi
 title: "पुष्टि पूर्वाग्रह"
 summary: "वह प्रवृत्ति जिसमें व्यक्ति वे जानकारी खोजता, व्याख्या करता और याद रखता है जो उसकी पहले से ही मौजूद विश्वासों की पुष्टि करती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "3007f6437e16dc2f"

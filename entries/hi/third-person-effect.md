@@ -3,7 +3,7 @@ slug: third-person-effect
 lang: hi
 title: "तृतीय-पुरुष प्रभाव"
 summary: "हम मानते हैं कि मीडिया और प्रभावित करने वाले संदेश हम पर कम और दूसरों पर अधिक असर डालते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "821d76ec8fd78738"

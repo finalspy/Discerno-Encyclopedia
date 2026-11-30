@@ -3,7 +3,7 @@ slug: composition-division
 lang: hi
 title: "संयोजन और विभाजन"
 summary: "बिना किसी कारण के, पूरे पर उसके हिस्सों के गुण, या हिस्सों पर पूरे के गुण आरोपित करना।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c263d1f026ab60b6"

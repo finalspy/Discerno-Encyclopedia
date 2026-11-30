@@ -3,7 +3,7 @@ slug: defensive-attribution
 lang: hi
 title: "रक्षात्मक आरोपण"
 summary: "कोई दुर्घटना जितनी गंभीर हो या हमसे जितनी मिलती-जुलती हो, हम उतना ही उसकी ज़िम्मेदारी ऐसे तय करते हैं जिससे हमें तसल्ली मिले।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "1b117f8609d40e54"

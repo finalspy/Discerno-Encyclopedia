@@ -3,7 +3,7 @@ slug: firehose-of-falsehood
 lang: hi
 title: "झूठ की आग की बौछार"
 summary: "अनेक चैनलों पर लगातार, बिना किसी सुसंगति की चिंता किए, संदेशों का एक विशाल आयतन प्रसारित किया जाता है, ताकि ध्यान को संतृप्त किया जा सके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "3d206669e24b1cc3"

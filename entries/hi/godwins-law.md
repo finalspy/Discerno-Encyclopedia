@@ -4,7 +4,7 @@ lang: hi
 title: "गॉडविन का नियम"
 synonyms: ["गॉडविन का बिंदु"]
 summary: "ऑनलाइन बहस जितनी लंबी चलती है, उसमें नाज़ीवाद या हिटलर से तुलना होने की संभावना उतनी ही एक के करीब पहुँचती जाती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "0bb4ced2c454f795"

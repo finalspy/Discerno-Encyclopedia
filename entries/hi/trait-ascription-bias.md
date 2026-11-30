@@ -3,7 +3,7 @@ slug: trait-ascription-bias
 lang: hi
 title: "गुण आरोपण पूर्वाग्रह"
 summary: "हम स्वयं को परिस्थितियों के अनुसार बदलते हुए मानते हैं, लेकिन दूसरों को अधिक पूर्वानुमानित और स्थिर मानते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4c184b301e04c4a3"

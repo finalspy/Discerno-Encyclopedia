@@ -3,7 +3,7 @@ slug: weber-fechner-law
 lang: hi
 title: "वेबर-फेचनर नियम"
 summary: "बड़ी संख्याओं की भावना और अनुमान निरपेक्ष अंतरों के बजाय अनुपातों पर निर्भर करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "837df7cfe1961ebb"

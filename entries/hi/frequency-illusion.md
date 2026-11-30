@@ -4,7 +4,7 @@ lang: hi
 title: "आवृत्ति भ्रम"
 synonyms: ["बाडर-माइनहोफ़ प्रभाव"]
 summary: "किसी चीज़ को एक बार ध्यान में आने के बाद, हम उसे हर जगह देखने लगते हैं और गलतफहमी में मान लेते हैं कि उसकी आवृत्ति बढ़ गई है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "fcf6b46d2f427303"

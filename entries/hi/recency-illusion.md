@@ -3,7 +3,7 @@ slug: recency-illusion
 lang: hi
 title: "ताज़गी भ्रम"
 summary: "हम अक्सर यह मान लेते हैं कि कोई शब्द या प्रयोग नया है, क्योंकि हमने उसे अभी-अभी नोट किया है, जबकि वह वास्तव में बहुत समय से मौजूद है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ce14d645afc15e16"

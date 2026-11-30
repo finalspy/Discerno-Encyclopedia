@@ -4,7 +4,7 @@ lang: hi
 title: "मिथ्या संतुलन"
 synonyms: ["मिथ्या मीडिया समतुल्यता"]
 summary: "दो स्थितियों को समतुल्य प्रस्तुत किया जाता है, जबकि प्रमाण या विशेषज्ञों की सहमति स्पष्ट रूप से एक पक्ष की ओर झुकी हुई है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4a941b3d4b2598e9"

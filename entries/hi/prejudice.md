@@ -3,7 +3,7 @@ slug: prejudice
 lang: hi
 title: "पूर्वाग्रह"
 summary: "किसी व्यक्ति की स्थिति के बारे में कुछ जाने बिना, केवल किसी समूह से जुड़े होने के कारण उसके प्रति नकारात्मक रवैया।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "90dbbfb78c724cf2"

@@ -3,7 +3,7 @@ slug: groupthink
 lang: hi
 title: "समूह सोच"
 summary: "एक मजबूत और एकजुट समूह में, सर्वसम्मति की खोज, विकल्पों के यथार्थवादी मूल्यांकन पर हावी हो सकती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "9bd1f4bc1ac85018"

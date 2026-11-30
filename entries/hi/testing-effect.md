@@ -3,7 +3,7 @@ slug: testing-effect
 lang: hi
 title: "परीक्षण प्रभाव"
 summary: "किसी जानकारी पर खुद को परखना उसे याद रखने में उसे दोबारा पढ़ने की तुलना में अधिक सहायक होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "b8ac6e8a40319267"

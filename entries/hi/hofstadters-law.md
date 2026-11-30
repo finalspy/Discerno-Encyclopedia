@@ -3,7 +3,7 @@ slug: hofstadters-law
 lang: hi
 title: "हॉफस्टैडर का नियम"
 summary: "कोई भी कार्य हमेशा अनुमानित समय से अधिक लेता है, भले ही हॉफस्टैडर के नियम को ध्यान में रखा जाए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "75377f439f23646c"

@@ -3,7 +3,7 @@ slug: mental-accounting
 lang: hi
 title: "मानसिक लेखा"
 summary: "हम पैसे को उसके स्रोत या उसके उपयोग के आधार पर अलग-अलग ढंग से देखते हैं, हालाँकि यह पूरी तरह से बदलने योग्य (interchangeable) है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "23d1a322941ce088"

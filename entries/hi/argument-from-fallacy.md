@@ -3,7 +3,7 @@ slug: argument-from-fallacy
 lang: hi
 title: "भ्रांति से तर्क"
 summary: "हम यह निष्कर्ष निकालते हैं कि कोई दावा गलत है, क्योंकि उसके पक्ष में दिया गया तर्क कमज़ोर है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "fcb97d76d9b20412"

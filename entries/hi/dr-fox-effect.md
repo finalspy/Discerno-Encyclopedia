@@ -4,7 +4,7 @@ lang: hi
 title: "डॉ. फॉक्स प्रभाव"
 synonyms: ["शैक्षणिक मोह"]
 summary: "एक आत्मविश्वासी और अभिव्यंजक वक्ता, भले ही उसके भाषण की सामग्री खाली हो, भी कुशल और स्पष्ट प्रतीत होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "af44e4e12860c973"

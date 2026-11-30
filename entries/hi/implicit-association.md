@@ -3,7 +3,7 @@ slug: implicit-association
 lang: hi
 title: "अंतर्निहित संयोजन"
 summary: "विचारों के बीच तेज़ मानसिक संबंधों को अप्रत्यक्ष रूप से मापा जा सकता है, लेकिन इन मापों की सीमाएँ विवादित हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7f9a2b5eefb166f9"

@@ -3,7 +3,7 @@ slug: humor-effect
 lang: hi
 title: "ह्यूमर प्रभाव"
 summary: "हास्यपूर्ण सामग्री बिना हास्य वाली सामग्री की तुलना में बेहतर याद रहती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "16699eae57e2a5a5"

@@ -3,7 +3,7 @@ slug: suggestibility
 lang: hi
 title: "सुझावशीलता"
 summary: "एक व्यक्ति दूसरों द्वारा प्रस्तावित चीज़ों को स्वीकार कर सकता है और उन्हें अपने स्मृतियों या विश्वासों में शामिल कर सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f3d03b8b9c828e56"

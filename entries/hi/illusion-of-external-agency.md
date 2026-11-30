@@ -3,7 +3,7 @@ slug: illusion-of-external-agency
 lang: hi
 title: "बाहरी एजेंसी का भ्रम"
 summary: "हम अक्सर अपनी ही अनुकूलन क्षमता से उत्पन्न सुधारों को एक बाहरी, कल्याणकारी शक्ति के कार्य मान लेते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f79f35f25402f6d9"

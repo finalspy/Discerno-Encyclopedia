@@ -3,7 +3,7 @@ slug: clustering-illusion
 lang: hi
 title: "क्लस्टरिंग भ्रम"
 summary: "हम यादृच्छिक डेटा में अर्थपूर्ण पैटर्न या श्रृंखलाओं को देखते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "03363f599322d3ad"

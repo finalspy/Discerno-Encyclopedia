@@ -3,7 +3,7 @@ slug: illusion-of-asymmetric-insight
 lang: hi
 title: "असममित अंतर्दृष्टि का भ्रम"
 summary: "हम सोचते हैं कि हम दूसरों को उससे बेहतर जानते हैं जितना वे हमें जानते हैं, और उन्हें उससे बेहतर समझते हैं जितना वे खुद को समझते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "27a885029bd589ac"

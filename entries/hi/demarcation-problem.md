@@ -4,7 +4,7 @@ lang: hi
 title: "विभाजन समस्या"
 synonyms: ["सीमांकन मानदंड"]
 summary: "विज्ञान को जो विज्ञान नहीं है उससे क्या अलग करता है, यह प्रश्न, जिसका विज्ञान के दार्शनिकों ने कोई एक उत्तर नहीं दिया है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ffbed9a81993b6ee"

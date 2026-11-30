@@ -3,7 +3,7 @@ slug: benfords-law
 lang: hi
 title: "बेनफोर्ड का नियम"
 summary: "अनेक वास्तविक संख्याओं की श्रृंखलाओं में, एक निश्चित वितरण के अनुसार, पहला अंक 9 की तुलना में अधिक बार 1 होता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "bbaca3a05d87312f"

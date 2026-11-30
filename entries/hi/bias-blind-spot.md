@@ -3,7 +3,7 @@ slug: bias-blind-spot
 lang: hi
 title: "पूर्वाग्रह का अंधा बिंदु"
 summary: "हम दूसरों में पूर्वाग्रहों को अपने में से अधिक आसानी से पहचानते हैं, और हमें लगता है कि हम उनसे कम प्रभावित हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d9b5224988d952a8"

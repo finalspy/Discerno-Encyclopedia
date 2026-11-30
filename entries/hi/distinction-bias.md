@@ -3,7 +3,7 @@ slug: distinction-bias
 lang: hi
 title: "भेद-भाव पूर्वाग्रह"
 summary: "दो विकल्पों की तुलना एक साथ करने से अंतर महत्वपूर्ण लगते हैं, जबकि वास्तविक उपयोग में उनका कोई खास महत्व नहीं होता।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "28c42415d28e9cd2"

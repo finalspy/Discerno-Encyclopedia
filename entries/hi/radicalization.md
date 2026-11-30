@@ -3,7 +3,7 @@ slug: radicalization
 lang: hi
 title: "कट्टरपंथीकरण"
 summary: "वह प्रक्रिया जिसमें कोई व्यक्ति किसी भी उद्देश्य के लिए, हिंसा सहित, अनुचित साधनों का समर्थन या उपयोग करने को तैयार हो जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e4d01d59d931e4e9"

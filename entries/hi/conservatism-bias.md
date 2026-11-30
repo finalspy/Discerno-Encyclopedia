@@ -3,7 +3,7 @@ slug: conservatism-bias
 lang: hi
 title: "संरक्षणशीलता पूर्वाग्रह"
 summary: "नई जानकारी मिलने पर हम अपनी मान्यताओं को जितना बदलना चाहिए, उससे कम बदलते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "3498cd099270f732"

@@ -4,7 +4,7 @@ lang: hi
 title: "मौलिक आरोपण त्रुटि"
 synonyms: ["संगतता पूर्वाग्रह"]
 summary: "हम दूसरों के कार्यों को उनकी व्यक्तित्व या इरादों के आधार पर समझाते हैं, जबकि परिस्थितियों के प्रभाव को कम महत्व देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "18baa4b741c71708"

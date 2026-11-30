@@ -3,7 +3,7 @@ slug: spotlight-effect
 lang: hi
 title: "स्पॉटलाइट प्रभाव"
 summary: "हम अक्सर इस बात को बहुत अधिक महत्व देते हैं कि दूसरे लोग हमारी बाहरी आकृति या हमारे व्यवहार को कितनी ध्यान से देखते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "bb5258295eeafcfc"

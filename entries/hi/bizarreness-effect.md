@@ -3,7 +3,7 @@ slug: bizarreness-effect
 lang: hi
 title: "विचित्रता प्रभाव"
 summary: "असामान्य सामग्री सामान्य सामग्री की तुलना में अधिक अच्छी तरह याद रहती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "2c8540bba87f9ceb"

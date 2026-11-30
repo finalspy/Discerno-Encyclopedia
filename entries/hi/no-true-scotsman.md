@@ -3,7 +3,7 @@ slug: no-true-scotsman
 lang: hi
 title: "कोई सच्चा स्कॉटिश"
 summary: "किसी प्रत्यक्ष उदाहरण के सामने, बाद में समूह को पुनर्परिभाषित कर दिया जाता है ताकि उसे उससे बाहर रखा जा सके और सामान्यीकरण को बनाए रखा जा सके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "669318c80f5753af"

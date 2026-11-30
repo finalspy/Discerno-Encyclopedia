@@ -3,7 +3,7 @@ slug: next-in-line-effect
 lang: hi
 title: "अगला-इन-लाइन प्रभाव"
 summary: "जो बातें हमारी बारी आने से ठीक पहले कही जाती हैं, उन्हें हम अच्छी तरह याद नहीं रख पाते।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a8cb2734e6c72ddd"

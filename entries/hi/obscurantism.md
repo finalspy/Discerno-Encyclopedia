@@ -4,7 +4,7 @@ lang: hi
 title: "अंधकारवाद"
 synonyms: ["अंधविश्वासवाद"]
 summary: "गोपनीयता, सवाल पूछने पर रोक या अज्ञान के गुणगान के ज़रिए ज्ञान और आलोचनात्मक जाँच तक पहुँच में बाधा डालने वाला रवैया या नीति।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "db0d9a13bf283396"

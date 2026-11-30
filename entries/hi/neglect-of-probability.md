@@ -3,7 +3,7 @@ slug: neglect-of-probability
 lang: hi
 title: "संभावना की उपेक्षा"
 summary: "जब कोई मुद्दा गहरी भावनाओं को जगाता है, तो हम उसके संभावित परिणामों पर प्रतिक्रिया देते हुए उसकी वास्तविक संभावना को भूल जाते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a644262a2f4ee1a6"

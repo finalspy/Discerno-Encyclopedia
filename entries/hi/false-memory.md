@@ -3,7 +3,7 @@ slug: false-memory
 lang: hi
 title: "मिथ्या स्मृति"
 summary: "हम उन घटनाओं को याद करते हैं जो कभी नहीं हुईं, या उन्हें इस तरह से याद करते हैं जैसे वे अलग-अलग ढंग से घटी थीं, और यह सब पूरी ईमानदारी के साथ करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "19fe812f224d0340"

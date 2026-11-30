@@ -3,7 +3,7 @@ slug: survivorship-bias
 lang: hi
 title: "उत्तरजीविता पूर्वाग्रह"
 summary: "हम उन परिणामों से निष्कर्ष निकालते हैं जो सफल हुए या बचे हुए हैं, जबकि नमूने से गायब हो चुके सभी मामलों को भूल जाते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ac3d85f03f0da3a2"

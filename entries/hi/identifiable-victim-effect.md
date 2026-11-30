@@ -3,7 +3,7 @@ slug: identifiable-victim-effect
 lang: hi
 title: "पहचान योग्य पीड़ित प्रभाव"
 summary: "हम किसी एक विशिष्ट, पहचाने गए व्यक्ति के भाग्य पर, आँकड़ों में बताए गए बहुत से पीड़ितों की तुलना में अधिक प्रतिक्रिया करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "97501da670b4eeef"

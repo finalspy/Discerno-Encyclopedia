@@ -3,7 +3,7 @@ slug: negativity-bias
 lang: hi
 title: "नकारात्मकता पूर्वाग्रह"
 summary: "समान तीव्रता पर, नकारात्मक सूचनाएँ और घटनाएँ ध्यान, स्मृति और निर्णय क्षमता पर सकारात्मक सूचनाओं और घटनाओं की तुलना में अधिक प्रभाव डालती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "9fffa20b8504dc48"

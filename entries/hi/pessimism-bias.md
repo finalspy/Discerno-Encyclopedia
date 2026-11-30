@@ -3,7 +3,7 @@ slug: pessimism-bias
 lang: hi
 title: "निराशावाद पूर्वाग्रह"
 summary: "हम अक्सर इस बात की संभावना को बढ़ा-चढ़ाकर देखते हैं कि नकारात्मक घटनाएं हमारे साथ हो सकती हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a82bcff99886ed74"

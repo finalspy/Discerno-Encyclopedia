@@ -3,7 +3,7 @@ slug: ikea-effect
 lang: hi
 title: "आइकिया प्रभाव"
 summary: "हम उस चीज़ को अधिक मूल्य देते हैं जिसे हमने स्वयं बनाने में योगदान दिया है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ade99b86e97e4807"

@@ -3,7 +3,7 @@ slug: spacing-effect
 lang: hi
 title: "स्पेसिंग प्रभाव"
 summary: "वह सामग्री याद रखने में अधिक प्रभावी होती है जिसे कई बार, समय के अंतराल पर दोहराया जाता है, बजाय एक ही लंबी सत्र में दोहराए जाने की।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "d2e8cb9bdf93edaf"

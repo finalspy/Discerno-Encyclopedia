@@ -4,7 +4,7 @@ lang: hi
 title: "फ्रेमिंग प्रभाव"
 synonyms: ["फ्रेमिंग"]
 summary: "एक ही जानकारी, इस बात पर निर्भर करते हुए कि उसे लाभ या हानि के रूप में कैसे प्रस्तुत किया जाता है, अलग-अलग निर्णयों की ओर ले जाती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a9875867334755cb"

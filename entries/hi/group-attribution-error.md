@@ -3,7 +3,7 @@ slug: group-attribution-error
 lang: hi
 title: "समूह आरोपण त्रुटि"
 summary: "यह माना जाता है कि किसी समूह का निर्णय उसके सदस्यों की राय को दर्शाता है, या किसी सदस्य का व्यवहार पूरे समूह के व्यवहार को दर्शाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "13d205e398599358"

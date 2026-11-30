@@ -4,7 +4,7 @@ lang: hi
 title: "अनुभव-आधारित प्रमाण"
 synonyms: ["अनecdotal पूर्वाग्रह"]
 summary: "हम एक अलग-थलग कथा को प्रमाण के रूप में स्वीकार कर लेते हैं, भले ही अधिक मजबूत डेटा इसके विपरीत संकेत दे रहा हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ac2a903249c989e1"

@@ -3,7 +3,7 @@ slug: selective-perception
 lang: hi
 title: "चयनात्मक धारणा"
 summary: "हम अपनी उम्मीदों और अपनी पहचान के आधार पर एक ही घटना को अलग-अलग ढंग से समझते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "caca15d8031bd235"

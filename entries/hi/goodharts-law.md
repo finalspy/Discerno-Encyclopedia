@@ -3,7 +3,7 @@ slug: goodharts-law
 lang: hi
 title: "गुडहार्ट का नियम"
 summary: "जब कोई माप एक लक्ष्य बन जाता है, तो वह एक अच्छा माप नहीं रह जाता।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "0f533f3ec6b74bce"

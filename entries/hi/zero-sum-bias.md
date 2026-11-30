@@ -3,7 +3,7 @@ slug: zero-sum-bias
 lang: hi
 title: "शून्य-योग पक्षपात"
 summary: "हम किसी स्थिति को एक खेल की तरह देखते हैं, जहाँ एक व्यक्ति की जीत दूसरे की हार होती है, भले ही वास्तव में ऐसा न हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4d1fa8d2efe2826f"

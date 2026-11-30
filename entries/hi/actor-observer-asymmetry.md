@@ -3,7 +3,7 @@ slug: actor-observer-asymmetry
 lang: hi
 title: "अभिनेता-दर्शक असममितता"
 summary: "हम अपनी कार्रवाइयों का कारण परिस्थितियों में ढूंढते हैं, लेकिन दूसरों की कार्रवाइयों को उनकी व्यक्तित्व से जोड़ते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "a97d2dd22550baa3"

@@ -3,7 +3,7 @@ slug: hitchens-razor
 lang: hi
 title: "हिचेंस का उस्तरा"
 summary: "बिना प्रमाण के जो कुछ कहा जाता है, उसे बिना प्रमाण के अस्वीकार किया जा सकता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "570e711cd6b4e077"

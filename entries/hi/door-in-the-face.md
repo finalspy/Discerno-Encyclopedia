@@ -3,7 +3,7 @@ slug: door-in-the-face
 lang: hi
 title: "मुँह पर दरवाज़ा तकनीक"
 summary: "पहले एक अत्यधिक मांग की जाती है जिसे अस्वीकार कर दिया जाता है, ताकि बाद में वास्तविक रूप से इच्छित मांग स्वीकार कर ली जाए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "0a3be80144d11d3a"

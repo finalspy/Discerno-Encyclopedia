@@ -3,7 +3,7 @@ slug: social-desirability-bias
 lang: hi
 title: "सामाजिक वांछनीयता पूर्वाग्रह"
 summary: "किसी सर्वेक्षण में हम वह उत्तर देते हैं जो सामाजिक रूप से स्वीकार्य लगता है, न कि जो हम सच में सोचते या करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f6d7ba96852405f7"

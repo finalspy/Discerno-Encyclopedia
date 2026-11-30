@@ -3,7 +3,7 @@ slug: false-consensus-effect
 lang: hi
 title: "मिथ्या सहमति प्रभाव"
 summary: "हम अक्सर उन लोगों की संख्या को अधिक अनुमानित करते हैं जो हमारी राय, हमारे विकल्प या हमारे व्यवहार से सहमत होते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "464bc20f22f414ad"

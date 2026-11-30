@@ -3,7 +3,7 @@ slug: peter-principle
 lang: hi
 title: "पीटर सिद्धांत"
 summary: "एक पदानुक्रम में, प्रत्येक व्यक्ति को तब तक प्रमोट किया जाता है जब तक कि वह उस पद के लिए योग्य न रहे।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "24df5feed5cf2373"

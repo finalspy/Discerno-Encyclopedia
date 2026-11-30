@@ -4,7 +4,7 @@ lang: hi
 title: "लक्ष्य बदलना"
 synonyms: ["मानदंडों में बदलाव"]
 summary: "जब कोई प्रमाण निर्धारित आवश्यकता को पूरा करता है, तो उस आवश्यकता को बढ़ा दिया जाता है ताकि उस बिंदु को स्वीकार न किया जाए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "75c6dd2d46e022a3"

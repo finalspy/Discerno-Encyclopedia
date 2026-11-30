@@ -4,7 +4,7 @@ lang: hi
 title: "लोडेड भाषा"
 synonyms: ["भारित शब्द"]
 summary: "हम तर्क प्रस्तुत किए बिना, निर्णय को प्रभावित करने के लिए भावनात्मक रूप से भारी शब्दों का प्रयोग करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "e99f04d966d37387"

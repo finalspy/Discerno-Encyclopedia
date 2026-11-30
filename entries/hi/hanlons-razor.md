@@ -3,7 +3,7 @@ slug: hanlons-razor
 lang: hi
 title: "हैनलन का उस्तरा"
 summary: "जिस बात को अज्ञानता या गलती से समझाया जा सकता है, उसे जानबूझकर किए गए बुरे इरादे की वजह न मानें।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "7259da2b893f114f"

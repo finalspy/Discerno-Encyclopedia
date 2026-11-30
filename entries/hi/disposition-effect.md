@@ -3,7 +3,7 @@ slug: disposition-effect
 lang: hi
 title: "निपटान प्रभाव"
 summary: "निवेशक अक्सर उन संपत्तियों को बहुत जल्दी बेच देते हैं जो लाभदायक हुई हैं, और उन संपत्तियों को बहुत देर तक रखते हैं जो हानिकारक हुई हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "03be135aa20e0a32"

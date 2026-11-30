@@ -4,7 +4,7 @@ lang: hi
 title: "निर्मित संदेह"
 synonyms: ["अज्ञानतावाद", "संस्थागत संदेह"]
 summary: "प्रमुख प्रमाणों की पुष्टि होने के बावजूद, किसी विषय की अनिश्चितता को उभारकर निर्णय को टालना।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4532cd09795f5ec4"

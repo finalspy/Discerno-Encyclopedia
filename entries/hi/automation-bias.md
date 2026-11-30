@@ -3,7 +3,7 @@ slug: automation-bias
 lang: hi
 title: "स्वचालन पूर्वाग्रह"
 summary: "हम स्वचालित प्रणाली के संकेतों पर बहुत अधिक भरोसा करते हैं, इतना कि विपरीत जानकारी को नजरअंदाज कर देते हैं या उसकी सत्यापन प्रक्रिया नहीं करते।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4edc8f5621c7aa37"

@@ -4,7 +4,7 @@ lang: hi
 title: "पुआल का पुतला"
 synonyms: ["पतला आदमी", "डराने वाला"]
 summary: "दूसरे की स्थिति को विकृत करके उसे आसानी से खंडित करना, बजाय इसके कि उसके वास्तविक कथन का उत्तर दिया जाए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c6e7678477dd664d"

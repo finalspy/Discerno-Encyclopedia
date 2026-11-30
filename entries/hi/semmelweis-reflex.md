@@ -3,7 +3,7 @@ slug: semmelweis-reflex
 lang: hi
 title: "सेमेलवाइस प्रतिवर्त"
 summary: "हम किसी खोज को इसलिए अस्वीकार कर देते हैं क्योंकि यह स्थापित प्रथाओं या विचारों के विरोध में है, बिना इसके प्रमाणों का परीक्षण किए।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "8fde32d7fbcfe5a9"

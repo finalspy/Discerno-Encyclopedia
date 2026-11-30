@@ -4,7 +4,7 @@ lang: hi
 title: "व्हाट-अबाउटिज़्म"
 synonyms: ["और आपका क्या हाल है?", "तुलना द्वारा विषय भटकाना"]
 summary: "किसी आलोचना का जवाब देने के बजाय, आलोचक के किसी वास्तविक या काल्पनिक व्यवहार की ओर इशारा करना।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "cd6c157bb441d6b9"

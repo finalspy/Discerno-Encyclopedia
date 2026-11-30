@@ -3,7 +3,7 @@ slug: stereotyping
 lang: hi
 title: "स्टीरियोटाइपिंग"
 summary: "किसी व्यक्ति को उसके समूह की मान्यताओं के आधार पर विशेषताएँ सौंपी जाती हैं, यह ध्यान दिए बिना कि वह वास्तव में कौन है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "bfeed1e0785f9f63"

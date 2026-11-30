@@ -3,7 +3,7 @@ slug: insensitivity-to-sample-size
 lang: hi
 title: "नमूना आकार की असंवेदनशीलता"
 summary: "पर्यवेक्षण किए गए मामलों की संख्या को ध्यान में न रखते हुए परिणाम का मूल्यांकन किया जाता है, जबकि छोटे नमूनों में अधिक भिन्नता होती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "032678b5350c6f62"

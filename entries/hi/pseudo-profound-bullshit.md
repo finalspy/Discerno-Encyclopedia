@@ -4,7 +4,7 @@ lang: hi
 title: "छद्म-गंभीर बकवास"
 synonyms: ["मूढ़-गंभीर बकवास", "मूढ़-गंभीर मूढ़ता"]
 summary: "अमूर्त, गंभीर और अस्पष्ट वाक्य गहराई का भ्रम पैदा करते हैं, जबकि वे कोई सत्यापन योग्य तथ्य प्रस्तुत नहीं करते।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "8feffedae0792973"

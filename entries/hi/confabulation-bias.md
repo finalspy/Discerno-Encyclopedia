@@ -3,7 +3,7 @@ slug: confabulation-bias
 lang: hi
 title: "कथा-निर्माण"
 summary: "वे अपने विकल्पों के लिए ईमानदारी से व्याख्याएँ देते हैं, हालाँकि ये व्याख्याएँ उन वास्तविक कारणों से मेल नहीं खातीं जो वास्तव में उन विकल्पों के पीछे थे।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "cb70db6838b884a9"

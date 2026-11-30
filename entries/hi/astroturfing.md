@@ -4,7 +4,7 @@ lang: hi
 title: "एस्ट्रोटाफिंग"
 synonyms: ["नकली जन-आंदोलन"]
 summary: "हम एक व्यवस्थित और वित्त पोषित अभियान को नागरिकों या उपभोक्ताओं की स्वतः उत्पन्न हुई एक सामूहिक गतिविधि के रूप में प्रस्तुत करते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "df4345487c93a7ed"

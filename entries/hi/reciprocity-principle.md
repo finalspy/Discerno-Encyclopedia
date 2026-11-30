@@ -3,7 +3,7 @@ slug: reciprocity-principle
 lang: hi
 title: "पारस्परिकता सिद्धांत"
 summary: "एक छोटा सा उपहार या सेवा प्रदान की जाती है ताकि एक कर्ज का भाव पैदा हो, जिससे बाद में किसी अनुरोध को स्वीकार करने के लिए प्रेरित किया जा सके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "31fbdc4d131b76b4"

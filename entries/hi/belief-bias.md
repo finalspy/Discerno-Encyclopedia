@@ -3,7 +3,7 @@ slug: belief-bias
 lang: hi
 title: "विश्वास पूर्वाग्रह"
 summary: "किसी तर्क की मजबूती को उसकी तर्कशक्ति के आधार पर नहीं, बल्कि उसके निष्कर्ष की विश्वसनीयता के आधार पर मापा जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "299dc39e78da0992"

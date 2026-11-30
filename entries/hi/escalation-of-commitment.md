@@ -4,7 +4,7 @@ lang: hi
 title: "प्रतिबद्धता में वृद्धि"
 synonyms: ["अतार्किक तीव्रता"]
 summary: "हम एक विफलता की ओर ले जाने वाले निर्णय में निवेश जारी रखते हैं, ताकि पिछले चयनों को सही ठहराया जा सके।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "c05d0ab8663c0a46"

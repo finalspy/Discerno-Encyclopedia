@@ -3,7 +3,7 @@ slug: self-serving-bias
 lang: hi
 title: "स्व-सेवा पूर्वाग्रह"
 summary: "हम अपनी सफलताओं का श्रेय अपने गुणों को और असफलताओं का दोष परिस्थितियों को देते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "87faf70a2923a5fb"

@@ -4,7 +4,7 @@ lang: hi
 title: "उपकरण का नियम"
 synonyms: ["मैस्लो की हथौड़ा"]
 summary: "जब हमारे पास कोई परिचित उपकरण होता है, तो हम सभी समस्याओं को ऐसे देखने लगते हैं मानो वह उनके लिए ही बना हो।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "4c3c0cce6c7a06bb"

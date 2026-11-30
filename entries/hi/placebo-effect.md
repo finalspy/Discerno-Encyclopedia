@@ -3,7 +3,7 @@ slug: placebo-effect
 lang: hi
 title: "प्लेसबो प्रभाव"
 summary: "कोई सुधार जो बिना सक्रिय तत्व वाले उपचार के बाद महसूस किया जाता है, जिसमें से कुछ हिस्सा उपचार के अलावा अन्य कारकों से आता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "864f430e7253767c"

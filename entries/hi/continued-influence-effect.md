@@ -3,7 +3,7 @@ slug: continued-influence-effect
 lang: hi
 title: "निरंतर प्रभाव प्रभाव"
 summary: "गलत जानकारी, भले ही उसे सुधार दिया गया हो और सुधार समझ लिया गया हो, तर्क को प्रभावित करना जारी रखती है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "6316c156109f171d"

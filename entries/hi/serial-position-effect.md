@@ -4,7 +4,7 @@ lang: hi
 title: "क्रम स्थिति प्रभाव"
 synonyms: ["प्राथमिकता प्रभाव", "ताज़गी प्रभाव"]
 summary: "सूची के प्रारंभिक और अंतिम तत्वों को बीच वाले तत्वों की तुलना में बेहतर याद रखा जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "5fb3198ec0df4da9"

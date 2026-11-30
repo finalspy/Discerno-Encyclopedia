@@ -3,7 +3,7 @@ slug: hard-easy-effect
 lang: hi
 title: "कठिन-आसान प्रभाव"
 summary: "हम अक्सर कठिन कार्यों के बारे में अत्यधिक आत्मविश्वास रखते हैं, जबकि सरल कार्यों के बारे में पर्याप्त आत्मविश्वास नहीं रखते।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "0b3593d1740c4a5b"

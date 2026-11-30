@@ -3,7 +3,7 @@ slug: illusory-correlation
 lang: hi
 title: "भ्रामक सहसंबंध"
 summary: "हम अक्सर दो तत्वों के बीच एक संबंध को महसूस करते हैं जो वास्तव में मौजूद नहीं होता है, या जो हमारे मानने से कमजोर होता है, अक्सर इसलिए क्योंकि दोनों ही तत्व बहुत प्रभावशाली होते हैं।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "f6e46555cdcad42f"

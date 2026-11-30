@@ -4,7 +4,7 @@ lang: hi
 title: "गिश गैलप"
 synonyms: ["तर्क बाढ़"]
 summary: "बहुत जल्दी ही कमजोर दावों की एक बड़ी संख्या को एक साथ रखा जाता है, जिससे उपलब्ध समय में उन सभी का खंडन करना असंभव हो जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "ca078d01067c6e76"

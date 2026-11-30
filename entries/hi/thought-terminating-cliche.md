@@ -4,7 +4,7 @@ lang: hi
 title: "विचार-समाप्त करने वाला क्लिशी"
 synonyms: ["भारित भाषा"]
 summary: "एक पूर्ण, संक्षिप्त और अंतिम सूत्र, जिसका उपयोग किसी प्रश्न को बिना उत्तर दिए बंद करने के लिए किया जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "fc36e9ba5563903f"

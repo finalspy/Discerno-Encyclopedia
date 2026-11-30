@@ -3,7 +3,7 @@ slug: parkinsons-law
 lang: hi
 title: "पार्किन्सन का नियम"
 summary: "कार्य इस तरह फैलता है कि उसे पूरा करने के लिए उपलब्ध समय का पूरा उपयोग हो जाता है।"
-status: in-review
+status: draft
 translated_from:
   lang: fr
   hash: "5d43c9d493675d86"
