@@ -1,0 +1,39 @@
+name: Error in an entry
+description: Report a wrong claim, a doubtful or broken reference, or a neutrality problem.
+title: "Error: <slug>"
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The rules entries follow are in [CHARTER.md](../blob/main/CHARTER.md). Entries describe forms (techniques, signs, mechanisms), never conclusions, people or political sides.
+  - type: input
+    id: slug
+    attributes:
+      label: Entry
+      description: The slug of the entry, as in its address (for example `anchoring`).
+    validations:
+      required: true
+  - type: input
+    id: lang
+    attributes:
+      label: Language you read it in
+      description: The error may be in the French source or only in one translation.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of problem
+      options:
+        - A claim is wrong or not supported
+        - A reference is wrong, missing or broken
+        - Neutrality (a camp, a person or a group is targeted)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong
+      description: Quote the passage, say what is wrong and, if you can, give a source.
+    validations:
+      required: true

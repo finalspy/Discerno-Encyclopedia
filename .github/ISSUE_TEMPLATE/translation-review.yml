@@ -1,0 +1,55 @@
+name: Translation review
+description: Review a translated entry and send your corrections, without editing files.
+title: "Translation review: <lang>/<slug>"
+labels: ["translation", "review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing. The checklist is explained in [REVIEWING.md](../blob/main/REVIEWING.md). You can also correct the file directly and open a pull request.
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [en, es, de, it, pt, nl, pl, ro, ru, uk, tr, ar, hi, id, ja, ko, zh]
+    validations:
+      required: true
+  - type: input
+    id: slug
+    attributes:
+      label: Entry
+      description: The slug of the entry, as in its address (for example `anchoring`).
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: What you checked
+      options:
+        - label: "Meaning: nothing reversed, added or dropped (quantities, directions)"
+        - label: Descriptions stay descriptions, not advice
+        - label: Title, synonyms and terms are the established names in this language
+        - label: Names of authors, agreements and titles of works
+        - label: Readability, grammar and typography
+        - label: Examples stay neutral for readers of this language
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - I reviewed the whole entry
+        - I only checked some parts
+    validations:
+      required: true
+  - type: textarea
+    id: corrections
+    attributes:
+      label: Corrections
+      description: One per line, as "current text → proposed text", with a short reason when it is not obvious. Write "none" if the translation is right.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Public name (optional)
+      description: Leave empty to stay anonymous. If filled, this name or handle is recorded as the reviewer of the translation (reviewed_by) and shown publicly.

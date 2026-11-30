@@ -60,7 +60,7 @@ translated_from:
 - `pnpm run translations missing entries <lang>` lists the entries without a translation in a language.
 - `pnpm run translations stamp entries <lang>` writes the `hash` into every translation of a language written with `hash: "STAMP"`.
 - When the title, synonyms, summary or body of the source change, its translations become outdated: `pnpm run validate` lists them with a warning, and the sites show a notice until the translation and its `hash` are updated.
-- A translation is `in-review` until a reader of its language has reviewed it, and cannot be `published` before its source.
+- A translation is `in-review` until a reader of its language has reviewed it, and cannot be `published` before its source. A published translation records `last_reviewed` (the date of that review, `YYYY-MM-DD`) and, only if the reader wants to be named, `reviewed_by` (a public name or handle). How to review an entry or a translation: [REVIEWING.md](REVIEWING.md).
 
 ## Website
 

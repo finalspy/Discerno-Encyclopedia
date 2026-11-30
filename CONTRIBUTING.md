@@ -2,6 +2,8 @@
 
 Contributions are welcome: new entries, corrections, better sources, fixes to the validator. This repository holds the entries, their schema and their validator; nothing else.
 
+To review an entry or a translation, read [REVIEWING.md](REVIEWING.md): a GitHub account is all you need.
+
 ## Before you write
 
 - Read [CHARTER.md](CHARTER.md). Entries describe forms (techniques, signs, mechanisms), never conclusions, people or political sides. Examples are invented and neutral, or historical and documented; no living person and no currently active party or movement is named.

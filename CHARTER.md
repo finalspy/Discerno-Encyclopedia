@@ -31,8 +31,9 @@ The encyclopedia describes **forms** (techniques, signs, mechanisms), never conc
 
 14. `draft` then `in-review` then `published`. Entries in the sensitive section are published only after a review by someone qualified in the field (history, political science, psychology, philosophy of science), recorded with the review date. An entry that still lists open issues (`open_issues`) is not published until each one is closed. An entry in review may appear on the public site with a visible notice, except entries of the sensitive section, which wait for their review.
 15. A published entry is corrected in public: the history of changes is the git history.
-16. Nothing here is a verdict on a person or an organization.
+16. Content is reviewed once, on the source entry. Each translation is reviewed by a reader of its language for fidelity to the source (meaning, established terms, neutrality for its readers), and records the date of that review (`last_reviewed`). The checklists are in [REVIEWING.md](REVIEWING.md).
+17. Nothing here is a verdict on a person or an organization.
 
 ## Responding
 
-17. Advice on how to react to or counter a sign is limited to lawful, non-violent and proportionate actions: verifying, asking for sources, documenting, reporting to a platform or an authority, supporting the people targeted, taking part in civic life. It never recommends harassment, publishing private information, or dehumanizing the other side. The swap test applies to this advice as well.
+18. Advice on how to react to or counter a sign is limited to lawful, non-violent and proportionate actions: verifying, asking for sources, documenting, reporting to a platform or an authority, supporting the people targeted, taking part in civic life. It never recommends harassment, publishing private information, or dehumanizing the other side. The swap test applies to this advice as well.
