@@ -63,6 +63,7 @@ const rejected: ReadonlyArray<readonly [string, string]> = [
   ['drift-published-unreviewed', "must have required property 'reviewed_by'"],
   ['open-issues-invalid-kind', 'must be equal to one of the allowed values'],
   ['open-issues-published', 'a published entry must not have open issues (1)'],
+  ['title-duplicate', 'title "anchoring" is already used by "anchoring"'],
   ['law-missing-status', 'a laws-and-adages entry must state what kind of statement it is in a paragraph starting with "Status:"']
 ];
 
@@ -111,4 +112,9 @@ test('requires the review date of a published translation', () => {
   assert.ok(!unreviewed.ok && unreviewed.errors.some((error) => error.includes("'last_reviewed'")), JSON.stringify(unreviewed));
   assert.equal(parseTranslation(translation('published', 'last_reviewed: "2026-11-30"\nreviewed_by: A reader\n')).ok, true);
   assert.equal(parseTranslation(translation('published', 'last_reviewed: "30/11/2026"\n')).ok, false);
+});
+
+test('rejects two translations of one language with the same title', () => {
+  const messages = validateTranslations(fixture('translations-title-duplicate')).issues.map((issue) => issue.message);
+  assert.deepEqual(messages, ['title "Même titre" is already used by "anchoring"']);
 });

@@ -130,6 +130,11 @@ function checkEntry(file: string, issues: Issue[]): LocatedEntry | null {
   return valid ? { file, front } : null;
 }
 
+/** Two entries of one language cannot share a title: case, spacing and Unicode forms do not count. */
+function titleKey(title: string): string {
+  return title.normalize('NFKC').trim().replace(/\s+/g, ' ').toLocaleLowerCase();
+}
+
 function checkCrossReferences(entries: LocatedEntry[], issues: Issue[]): void {
   const slugs = new Set(entries.map((entry) => entry.front.slug));
   const aliasOwner = new Map<string, string>();
@@ -144,6 +149,17 @@ function checkCrossReferences(entries: LocatedEntry[], issues: Issue[]): void {
       } else {
         aliasOwner.set(alias, front.slug);
       }
+    }
+  }
+
+  const titleOwner = new Map<string, string>();
+  for (const { file, front } of entries) {
+    const key = titleKey(front.title);
+    const owner = titleOwner.get(key);
+    if (owner === undefined) {
+      titleOwner.set(key, front.slug);
+    } else {
+      issues.push({ file, message: `title "${front.title}" is already used by "${owner}"` });
     }
   }
 
@@ -192,6 +208,7 @@ export function validateTranslations(directory: string): TranslationReport {
       .filter((name) => name.endsWith('.md'))
       .sort();
     report.counts.set(lang, files.length);
+    const titleOwner = new Map<string, string>();
     for (const name of files) {
       const file = join(folder, name);
       const issues = report.issues;
@@ -206,6 +223,12 @@ export function validateTranslations(directory: string): TranslationReport {
       }
       if (front.lang !== lang) {
         issues.push({ file, message: `lang "${front.lang}" must equal its folder "${lang}"` });
+      }
+      const owner = titleOwner.get(titleKey(front.title));
+      if (owner === undefined) {
+        titleOwner.set(titleKey(front.title), front.slug);
+      } else {
+        issues.push({ file, message: `title "${front.title}" is already used by "${owner}"` });
       }
       const source = sources.get(front.slug);
       if (source === undefined) {
