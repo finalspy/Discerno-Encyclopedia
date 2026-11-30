@@ -30,6 +30,10 @@ export interface TranslationFrontMatter {
      */
     by: string;
   };
+  /** Date of the review by a reader of the language (YYYY-MM-DD); required to publish. */
+  last_reviewed?: string;
+  /** Public name or handle of that reader, only when they want to be named. */
+  reviewed_by?: string;
 }
 
 export interface ParsedTranslation {
@@ -57,8 +61,13 @@ const schema = {
         hash: { type: 'string', pattern: '^[0-9a-f]{16}$' },
         by: { type: 'string', pattern: '^[a-z0-9][a-z0-9._:/-]*$' }
       }
-    }
-  }
+    },
+    last_reviewed: { type: 'string', pattern: '^\\d{4}-\\d{2}-\\d{2}$' },
+    reviewed_by: { type: 'string', minLength: 1 }
+  },
+  // A published translation records the date of its review.
+  if: { properties: { status: { const: 'published' } }, required: ['status'] },
+  then: { properties: { last_reviewed: true }, required: ['last_reviewed'] }
 } as const;
 
 const validateFrontMatter = new Ajv2020({ allErrors: true, strict: true }).compile<TranslationFrontMatter>(schema);

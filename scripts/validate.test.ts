@@ -102,3 +102,13 @@ test('requires the writer of a translation', () => {
   assert.ok(!missing.ok && missing.errors.some((error) => error.includes("'by'")), JSON.stringify(missing));
   assert.equal(parseTranslation(translation('  by: Some Tool\n')).ok, false);
 });
+
+test('requires the review date of a published translation', () => {
+  const translation = (status: string, review: string): string =>
+    `---\nslug: a\nlang: en\ntitle: A\nsummary: S.\nstatus: ${status}\ntranslated_from:\n  lang: fr\n  hash: "0123456789abcdef"\n  by: claude\n${review}---\n`;
+  assert.equal(parseTranslation(translation('in-review', '')).ok, true);
+  const unreviewed = parseTranslation(translation('published', ''));
+  assert.ok(!unreviewed.ok && unreviewed.errors.some((error) => error.includes("'last_reviewed'")), JSON.stringify(unreviewed));
+  assert.equal(parseTranslation(translation('published', 'last_reviewed: "2026-11-30"\nreviewed_by: A reader\n')).ok, true);
+  assert.equal(parseTranslation(translation('published', 'last_reviewed: "30/11/2026"\n')).ok, false);
+});
