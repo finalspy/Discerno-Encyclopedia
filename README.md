@@ -105,11 +105,11 @@ What you build from an entry is shared under the same license.
 
 ## Releases
 
-After the deployment of the site, the `release` job of `.github/workflows/pages.yml` computes the next version from the Conventional Commits since the last tag (`scripts/calculate-version.sh --strict`), then creates the tag and the GitHub release, with notes grouped by type (`scripts/release-notes.sh`). No tag is made by hand.
+Before building the site, the `build` job of `.github/workflows/pages.yml` computes the next version from the Conventional Commits since the last tag (`scripts/calculate-version.sh --strict`) and shows it in the footer (`SITE_VERSION`; the last tag when nothing is releasable). After the deployment, the `release` job creates that tag and the GitHub release, with notes grouped by type (`scripts/release-notes.sh`). No tag is made by hand.
 
 - Versions are strict semver without a `v` prefix: `type!:` or `BREAKING CHANGE` gives a major release, `feat` a minor one, any other type a patch.
 - A commit that does not follow Conventional Commits fails the job. Accepted types: `build`, `chore`, `ci`, `docs`, `feat`, `fix`, `hotfix`, `perf`, `refactor`, `style`, `test`.
-- `package.json` keeps its version: the released version is the tag.
+- `package.json` keeps its version, unused: the released version is the tag. A local `pnpm run site:build` shows "development" unless `SITE_VERSION` is set.
 
 ## Sources of the topic list
 

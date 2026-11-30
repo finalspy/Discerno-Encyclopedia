@@ -16,6 +16,17 @@ function warn(message: string): void {
   console.warn(process.env.GITHUB_ACTIONS === 'true' ? `::warning::${message}` : `WARNING: ${message}`);
 }
 
+// The released version is the tag (README, "Releases"): the workflow computes it before the build and passes it here.
+// Unset (a local build): the footer says "development".
+const siteVersion = process.env.SITE_VERSION ?? '';
+if (siteVersion !== '' && !/^\d+\.\d+\.\d+$/.test(siteVersion)) {
+  console.error(`SITE_VERSION must be a bare semantic version such as 1.2.3, got "${siteVersion}"`);
+  process.exit(1);
+}
+if (siteVersion === '') {
+  warn('SITE_VERSION is unset: the footer shows "development"');
+}
+
 const analytics = readAnalytics(process.env);
 if (!analytics.ok) {
   console.error(analytics.error);
@@ -52,7 +63,7 @@ const entries: SiteEntry[] = readdirSync(entriesDirectory)
   });
 
 const pages = renderSite(entries, {
-  version: packageJson.version,
+  version: siteVersion === '' ? 'development' : siteVersion,
   buildDate: new Date().toISOString().slice(0, 10),
   repositoryUrl: packageJson.repository.url.replace(/\.git$/, ''),
   analytics: analytics.analytics,
