@@ -1,6 +1,6 @@
 # Reviewing
 
-Every entry waits for a human review before it is published. This guide is for reviewers: you need a GitHub account and nothing else. No install, no command line.
+Every entry waits for a human review before it is published. This guide is for reviewers: you need a GitHub account and nothing else. No install, no command line. Which entries come first: [REVIEW-ORDER.md](REVIEW-ORDER.md).
 
 Each file is reviewed on its own:
 
