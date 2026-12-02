@@ -45,3 +45,7 @@ By contributing you confirm that you wrote your contribution or have the right t
 - validator, schema and tests: [AGPL-3.0-only](LICENSES/AGPL-3.0-only.txt).
 
 The copyright notice and the attribution to use are in [LICENSE](LICENSE). There is no contributor agreement to sign.
+
+## Conduct and security
+
+Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). To report a vulnerability, follow the [security policy](SECURITY.md); do not open a public issue.
